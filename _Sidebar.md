@@ -1,3 +1,4 @@
+**[API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api)**  
 **Events**  
 IEvent
 IEventHandler  
@@ -46,4 +47,6 @@ useCollectionValidators
 useCollectionItemValidators
 
 **React Components**  
-Input  
+Input
+
+**[Motivation](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#motivation)**
