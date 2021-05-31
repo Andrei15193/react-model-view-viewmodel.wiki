@@ -12,7 +12,7 @@ A library for developing React applications using Model-View-ViewModel inspired 
 * **Observable Collection**
   * IReadOnlyObservableCollection\<TItem\>
   * IObservableCollection\<TItem\>
-  * observableCollection\<TItem\>(...)
+  * observableCollection\<TItem\>
 * **ViewModels**
   * ViewModel
 * **Forms**
