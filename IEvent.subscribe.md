@@ -1,4 +1,4 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [IEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent) / subscribe method
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [IEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent) / subscribe method
 
 Subscribes the given ``eventHandler`` to the event.
 
