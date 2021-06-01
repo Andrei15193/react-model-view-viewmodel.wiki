@@ -1,0 +1,17 @@
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / DispatchEvent\<TEventArgs\> class
+
+A base implementation of an event. To avoid misuse, declare a private event of this type and expose it as an [IEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
+
+Implements [IEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
+
+```typescript
+class DispatchEvent<TEventArgs = void> implements IEvent<TEventArgs>
+```
+
+### Template Parameters
+* **TEventArgs**: optional, can be used to provide context when notifying subscribers.
+
+### Methods
+* **[subscribe](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent.subscribe)**: subscribes the given ``eventHandler`` to the event.
+* **[unsubscribe](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent.unsubscribe)**: unsubscribes the given ``eventHandler`` to the event. The exact same object that was used to subscribe to the event must be passed as well.
+* **[dispatch](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent.dispatch)**: dispatches a notification to all subscribers.
