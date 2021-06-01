@@ -3,7 +3,7 @@
 An array of added items, if any.
 
 This is a read-only property.  
-Property type: _TItem_[]
+Property type: ``readonly`` _TItem_[]
 
 ```typescript
 readonly addedItems: readonly TItem[]
