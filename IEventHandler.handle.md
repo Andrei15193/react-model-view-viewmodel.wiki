@@ -1,4 +1,4 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [IEventHandler](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler) / handle method
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [IEventHandler\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler) / handle method
 
 The method that handles the event.
 
