@@ -8,5 +8,5 @@ interface IEvent<TEventArgs = void>
 * **TEventArgs**: optional, can be used to provide context when notifying subscribers.
 
 ### Methods
-* subscribe
-* unsubscribe
+* **[subscribe](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent.subscribe)**: Subscribes the given ``eventHandler`` to the event.
+* **[unsubscribe](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent.unsubscribe)**: Unsubscribes the given eventHandler to the event. The exact same object that was used to subscribe to the event must be passed as well.
