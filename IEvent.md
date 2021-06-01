@@ -1,3 +1,5 @@
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / IEvent
+
 Represents an event to which objects can subscribe and unsubscribe from. Similar to an event in .NET.
 
 ```typescript
