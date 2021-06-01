@@ -7,4 +7,4 @@ subscribe(eventHandler: IEventHandler<TEventArgs>): void
 ```
 
 ### Parameters
-* **eventHandler** - an event handler that gets notified when the event is raised.
+* **eventHandler**: [IEventHandler](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler)\<TEventArgs\>, an event handler that gets notified when the event is raised.
