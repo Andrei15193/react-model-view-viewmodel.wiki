@@ -7,4 +7,4 @@ subscribe(eventHandler: IEventHandler<TEventArgs>): void
 ```
 
 ### Parameters
-* **eventHandler** - An event handler that gets notified when the event is raised.
+* **eventHandler** - an event handler that gets notified when the event is raised.
