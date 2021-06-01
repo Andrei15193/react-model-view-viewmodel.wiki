@@ -1,4 +1,4 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / IEvent
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / IEvent interface
 
 Represents an event to which objects can subscribe and unsubscribe from. Similar to an event in .NET.
 
