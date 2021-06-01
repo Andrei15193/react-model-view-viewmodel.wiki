@@ -1,0 +1,12 @@
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [DispatchEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent) / unsubscribe method
+
+Unsubscribes the given ``eventHandler`` to the event. The exact same object that was used to subscribe to the event must be passed as well.
+
+This is a public method.
+
+```typescript
+public unsubscribe(eventHandler: IEventHandler<TEventArgs>): void
+```
+
+### Parameters
+* **eventHandler**: [IEventHandler\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler), the event handler that was previously subscribed to the event.
