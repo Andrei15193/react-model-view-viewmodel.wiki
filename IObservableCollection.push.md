@@ -9,5 +9,5 @@ push(...items: readonly TItem[]): number
 ### Parameters
 * **items**: ``readonly`` [_TItem_\[\]](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array), new elements to add at the end of the collection.
 
-### Returns
+### Returns: [number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number)
 Returns the new length of the collection.
