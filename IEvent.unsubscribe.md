@@ -1,0 +1,10 @@
+Unsubscribes the given ``eventHandler`` to the event. The exact same object that was used to subscribe to the event must be passed as well.
+
+Declaring type: [IEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
+
+```typescript
+unsubscribe(eventHandler: IEventHandler<TEventArgs>): void
+```
+
+### Parameters
+* **eventHandler** - The event handler that was previously subscribed to the event.
