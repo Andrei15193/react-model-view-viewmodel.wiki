@@ -2,7 +2,7 @@
 
 A base implementation of an event. To avoid misuse, declare a private event of this type and expose it as an [IEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
 
-Implements [IEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
+Implements [IEvent\<_TEventArgs_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
 
 ```typescript
 class DispatchEvent<TEventArgs = void> implements IEvent<TEventArgs>
