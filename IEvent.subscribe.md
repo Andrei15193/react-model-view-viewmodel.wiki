@@ -3,7 +3,7 @@ Subscribes the given ``eventHandler`` to the event.
 Declaring type: [IEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
 
 ```typescript
-subscribe(eventHandler: IEventHandler<TEventArgs>): void;
+subscribe(eventHandler: IEventHandler<TEventArgs>): void
 ```
 
 ### Parameters
