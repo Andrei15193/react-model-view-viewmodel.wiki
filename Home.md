@@ -39,7 +39,7 @@ As it can be observed, the Events module is the module all other modules depend 
 * **Events**
   * [IEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent)
   * [IEventHandler\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler)
-  * INotifyPropertiesChanged\<TEventArgs\>
+  * [INotifyPropertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyPropertiesChanged)
   * INotifyCollectionChanged\<TItem\>
   * ICollectionChange\<TItem\>
   * DispatchEvent\<TEventArgs\>
