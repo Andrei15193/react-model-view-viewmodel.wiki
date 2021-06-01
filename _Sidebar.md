@@ -2,7 +2,7 @@
 **[Overview](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#overview)**  
 **[API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api)**  
 **Events**  
-IEvent
+IEvent  
 IEventHandler  
 INotifyPropertiesChanged  
 INotifyCollectionChanged  
