@@ -1,4 +1,4 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [ICollectionChange](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ICollectionChange) / addedItems property
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [ICollectionChange\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ICollectionChange) / addedItems property
 
 An array of added items, if any.
 
