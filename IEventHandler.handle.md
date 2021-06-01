@@ -8,4 +8,4 @@ handle(subject: object, args: TEventArgs): void
 
 ### Parameters
 * **subject**: [object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object), the object that raised the event.
-* **args**: TEventArgs, a set of arguments that provide context for the event.
+* **args**: _TEventArgs_, a set of arguments that provide context for the event.
