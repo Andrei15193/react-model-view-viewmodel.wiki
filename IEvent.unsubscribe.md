@@ -7,4 +7,4 @@ unsubscribe(eventHandler: IEventHandler<TEventArgs>): void
 ```
 
 ### Parameters
-* **eventHandler**: [IEventHandler](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler)\<TEventArgs\>, the event handler that was previously subscribed to the event.
+* **eventHandler**: [IEventHandler\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler), the event handler that was previously subscribed to the event.
