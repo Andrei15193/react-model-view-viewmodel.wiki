@@ -2,12 +2,12 @@
 **[Overview](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#overview)**  
 **[API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api)**  
 **Events**  
-[IEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent)  
-[IEventHandler\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler)  
+[IEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent)  
+[IEventHandler](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler)  
 [INotifyPropertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyPropertiesChanged)  
-[INotifyCollectionChanged\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyCollectionChanged)  
-[ICollectionChange\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ICollectionChange)  
-[DispatchEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent)
+[INotifyCollectionChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyCollectionChanged)  
+[ICollectionChange](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ICollectionChange)  
+[DispatchEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent)
 
 **Observable Collection**  
 IReadOnlyObservableCollection  
