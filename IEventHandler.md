@@ -1,6 +1,6 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / IEventHandler\<TEventArgs\> interface
 
-An event handler used to subscribe to events. Similar to an [EventHandler](https://docs.microsoft.com/dotnet/api/system.eventhandler-1) delegate in .NET.
+An event handler used to subscribe to events. Similar to an [EventHandler\<TEventArgs\>](https://docs.microsoft.com/dotnet/api/system.eventhandler-1) delegate in .NET.
 
 ```typescript
 interface IEventHandler<TEventArgs = void>
