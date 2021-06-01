@@ -2,10 +2,10 @@
 
 Represents an observable collection based on the array interface.
 
-Extends [IObservableCollection\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IObservableCollection).
+Extends [IReadOnlyObservableCollection\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyObservableCollection).
 
 ```typescript
-interface IReadOnlyObservableCollection<TItem> extends IObservableCollection<TItem>
+interface IObservableCollection<TItem> extends IReadOnlyObservableCollection<TItem>
 ```
 
 ### Template Parameters
