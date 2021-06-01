@@ -10,9 +10,9 @@
 [DispatchEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent)
 
 **Observable Collection**  
-IReadOnlyObservableCollection  
-IObservableCollection  
-observableCollection
+[IReadOnlyObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyObservableCollection)  
+[IObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IObservableCollection)  
+[observableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/observableCollection)
 
 **ViewModels**  
 ViewModel
