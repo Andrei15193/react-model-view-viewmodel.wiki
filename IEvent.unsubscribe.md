@@ -7,4 +7,4 @@ unsubscribe(eventHandler: IEventHandler<TEventArgs>): void
 ```
 
 ### Parameters
-* **eventHandler** - The event handler that was previously subscribed to the event.
+* **eventHandler** - the event handler that was previously subscribed to the event.
