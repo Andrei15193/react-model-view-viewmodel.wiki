@@ -11,4 +11,4 @@ interface IEvent<TEventArgs = void>
 
 ### Methods
 * **[subscribe](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent.subscribe)**: subscribes the given ``eventHandler`` to the event.
-* **[unsubscribe](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent.unsubscribe)**: unsubscribes the given eventHandler to the event. The exact same object that was used to subscribe to the event must be passed as well.
+* **[unsubscribe](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent.unsubscribe)**: unsubscribes the given ``eventHandler`` to the event. The exact same object that was used to subscribe to the event must be passed as well.
