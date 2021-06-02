@@ -1,6 +1,6 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [ViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel) / notifyPropertiesChanged method
 
-Notifies all propertiesChanged subscribers that the provided property names may have changed.
+Notifies all [propertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel.propertiesChanged) subscribers that the provided property names may have changed.
 
 This is a protected method.
 
