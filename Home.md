@@ -48,7 +48,7 @@ As it can be observed, the Events module is the module all other modules depend 
   * [IObservableCollection\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IObservableCollection)
   * [observableCollection\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/observableCollection)
 * **ViewModels**
-  * ViewModel
+  * [ViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel)
 * **Forms**
   * IFormFieldViewModel\<TValue\>
   * FormFieldViewModel\<TValue\>
