@@ -1,4 +1,4 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [IFormFieldViewModel\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel) / value property
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [IFormFieldViewModel\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel) / isTouched property
 
 A flag indicating whether the field has been touched. Useful for cases when the error message should be displayed only if the field has been touched.
 
