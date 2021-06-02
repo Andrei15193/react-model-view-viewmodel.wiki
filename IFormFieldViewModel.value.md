@@ -6,5 +6,5 @@ This is a read-write property.
 Property type: _TValue_
 
 ```typescript
-he current value of the field.
+value: TValue
 ```
