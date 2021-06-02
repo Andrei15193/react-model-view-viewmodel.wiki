@@ -15,7 +15,7 @@
 [observableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/observableCollection)
 
 **ViewModels**  
-ViewModel
+[ViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel)
 
 **Forms**  
 IFormFieldViewModel  
