@@ -14,4 +14,4 @@ abstract class ViewModel implements INotifyPropertiesChanged
 * **[propertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel.propertiesChanged)**: an event that is raised when one or more properties may have changed.
 
 ### Methods
-* **[notifyPropertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel.notifyPropertiesChanged)**: notifies all ``propertiesChanged`` subscribers that the provided property names may have changed.
+* **[notifyPropertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel.notifyPropertiesChanged)**: notifies all [propertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel.propertiesChanged) subscribers that the provided property names may have changed.
