@@ -18,9 +18,9 @@
 [ViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel)
 
 **Forms**  
-IFormFieldViewModel  
-FormFieldViewModel  
-FormFieldCollectionViewModel
+[IFormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel)  
+[FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel)  
+[FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel)
 
 **Validation**  
 IReadOnlyValidatable  
