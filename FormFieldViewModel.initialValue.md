@@ -2,9 +2,9 @@
 
 The initial value of the field. Useful in scenarios where the input should be highlighted if the field has changed.
 
-This is a read-only property.  
+This is a public read-only property.  
 Property type: _TValue_
 
 ```typescript
-readonly initialValue: TValue
+public readonly initialValue: TValue
 ```
