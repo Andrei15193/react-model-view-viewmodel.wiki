@@ -1,0 +1,10 @@
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [FormFieldViewModel\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) / isInvalid property
+
+A flag indicating whether the field is invalid. Generally, when there is an associated error message.
+
+This is a public read-only property.  
+Property type: [Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+```typescript
+public isInvalid: boolean
+```
