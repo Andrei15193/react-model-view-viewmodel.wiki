@@ -19,6 +19,6 @@ abstract class FormFieldCollectionViewModel extends ViewModel implements IValida
 
 ### Methods
 
-* **[addField](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.addField)**: registers a new FormFieldViewModel having the provided initial value and returns it.
-* **[registerField](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.registerField)**: registers the provided FormFieldViewModel and returns it.
-* **[unregisterField](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.unregisterField)**: unregisters the provided FormFieldViewModel.
+* **[addField\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.addField)**: registers a new [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) having the provided initial value and returns it.
+* **[registerField\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.registerField)**: registers the provided [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) and returns it.
+* **[unregisterField\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.unregisterField)**: unregisters the provided [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel).
