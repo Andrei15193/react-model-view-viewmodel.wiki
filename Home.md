@@ -50,9 +50,9 @@ As it can be observed, the Events module is the module all other modules depend 
 * **ViewModels**
   * [ViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel)
 * **Forms**
-  * IFormFieldViewModel\<TValue\>
-  * FormFieldViewModel\<TValue\>
-  * FormFieldCollectionViewModel
+  * [IFormFieldViewModel\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel)
+  * [FormFieldViewModel\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel)
+  * [FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel)
 * **Validation**
   * IReadOnlyValidatable
   * IValidatable
