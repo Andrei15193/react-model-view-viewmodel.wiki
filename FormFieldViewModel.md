@@ -13,7 +13,7 @@ class FormFieldViewModel<TValue> extends ViewModel implements IFormFieldViewMode
 * **TValue**: the type of values the field contains.
 
 ### Constructors
-* **[constructor](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel.value)**: initializes a new instance of the [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) class.
+* **[constructor](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel.constructor)**: initializes a new instance of the [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) class.
 
 ### Properties
 * **[value](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel.value)**: the current value of the field.
