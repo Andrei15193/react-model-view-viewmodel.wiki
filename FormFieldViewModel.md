@@ -11,6 +11,10 @@ class FormFieldViewModel<TValue> extends ViewModel implements IFormFieldViewMode
 
 ### Template Parameters
 * **TValue**: the type of values the field contains.
+
+### Constructors
+* **[constructor](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel.value)**: initializes a new instance of the [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) class.
+
 ### Properties
 * **[value](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel.value)**: the current value of the field.
 * **[initialValue](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel.initialValue)**: the initial value of the field. Useful in scenarios where the input should be highlighted if the field has changed.
