@@ -2,9 +2,9 @@
 
 The current value of the field.
 
-This is a read-write property.  
+This is a public read-write property.  
 Property type: _TValue_
 
 ```typescript
-value: TValue
+public value: TValue
 ```
