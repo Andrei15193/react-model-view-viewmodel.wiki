@@ -7,7 +7,7 @@ type ValidatorCallback<TValidatable extends IValidatable> = (validatable: TValid
 ```
 
 ### Template Parameters
-* **TValidatable**: the type of validatable object to validate. Must implement [IValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IValidatable).
+* **TValidatable**: the type of validatable objects to validate. Must implement [IValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IValidatable).
 
 ### Parameters
 * **validatable**: _TValidatable_, the object being validated.
