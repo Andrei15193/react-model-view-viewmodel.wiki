@@ -1,0 +1,10 @@
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [IValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IValidatable) / error property
+
+An error message (or translation key) providing information as to why the field is invalid.
+
+This is a read-write property.  
+Property type: [string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) or [undefined](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined)
+
+```typescript
+error: string | undefined
+```
