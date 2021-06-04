@@ -1,6 +1,6 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / FormFieldCollectionViewModel class
 
-Contains a collection of fields. Typically, this is a enough to represent a form, however for a complex user form multiple such collections can be used as sections that make up the entire form.
+Represents a collection of fields. Typically, this is a enough to represent a form, however for a complex user form multiple such collections can be used as sections that make up the entire form.
 
 Extends [ViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel).  
 Implements  [IValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IValidatable).
