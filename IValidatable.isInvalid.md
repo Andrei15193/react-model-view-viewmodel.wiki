@@ -1,0 +1,10 @@
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [IValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IValidatable) / isInvalid property
+
+A flag indicating whether the field is invalid. Generally, when there is an associated error message.
+
+This is a read-only property.  
+Property type: [boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+```typescript
+readonly isInvalid: boolean
+```
