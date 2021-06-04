@@ -3,7 +3,7 @@
 Represents a validator callback.
 
 ```typescript
-type ValidatorCallback<TValidatable extends IValidatable> = (validatable: TValidatable) => string | undefined;
+type ValidatorCallback<TValidatable extends IValidatable> = (validatable: TValidatable) => string | undefined
 ```
 
 ### Template Parameters
