@@ -9,4 +9,4 @@ type ViewModelType<TViewModel extends INotifyPropertiesChanged> = {
 ```
 
 ### Template Parameters
-* **TViewModel**: the type of view model to watch. Must implement [INotifyPropertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyPropertiesChanged).
+* **TViewModel**: the type of view model to create. Must implement [INotifyPropertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyPropertiesChanged).
