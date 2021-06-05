@@ -36,17 +36,17 @@
 [registerCollectionItemValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/registerCollectionItemValidators)
 
 **React Hooks**  
-EventHandler  
-watchEvent  
-watchCollection  
-watchViewModel  
-ViewModelType  
-useViewModelType  
-ViewModelFactory  
-useViewModelFactory  
-useValidators  
-useCollectionValidators  
-useCollectionItemValidators
+[EventHandler](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/EventHandler)  
+[watchEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchEvent)  
+[watchCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchCollection)  
+[watchViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchViewModel)  
+[ViewModelType](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelType)  
+[useViewModelType](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelType)  
+[ViewModelFactory](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelFactory)  
+[useViewModelFactory](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelFactory)  
+[useValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useValidators)  
+[useCollectionValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionValidators)  
+[useCollectionItemValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionItemValidators)
 
 **React Components**  
 Input
