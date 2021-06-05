@@ -78,4 +78,4 @@ As it can be observed, the Events module is the module all other modules depend 
   * [useCollectionValidators\<TItem, TValidatableViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionValidators)
   * [useCollectionItemValidators\<TItem, TValidatableViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionItemValidators)
 * **React Components**
-  * Input
+  * [Input](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/Input)
