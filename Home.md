@@ -66,16 +66,16 @@ As it can be observed, the Events module is the module all other modules depend 
   * [registerCollectionValidators\<TItem, TValidatableViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/registerCollectionValidators)
   * [registerCollectionItemValidators\<TItem, TValidatableViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/registerCollectionItemValidators)
 * **React Hooks**
-  * EventHandler\<TEventArgs\>
-  * watchEvent\<TEventArgs\>
-  * watchCollection\<TItem\>
-  * watchViewModel\<TViewModel\>
-  * ViewModelType\<TViewModel\>
-  * useViewModelType\<TViewModel\>
-  * ViewModelFactory\<TViewModel\>
-  * useViewModelFactory\<TViewModel\>
-  * useValidators\<TValidatableViewModel\>
-  * useCollectionValidators\<TItem, TValidatableViewModel\>
-  * useCollectionItemValidators\<TItem, TValidatableViewModel\>
+  * [EventHandler\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/EventHandler)
+  * [watchEvent\<TEventArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchEvent)
+  * [watchCollection\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchCollection)
+  * [watchViewModel\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchViewModel)
+  * [ViewModelType\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelType)
+  * [useViewModelType\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelType)
+  * [ViewModelFactory\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelFactory)
+  * [useViewModelFactory\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelFactory)
+  * [useValidators\<TValidatableViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useValidators)
+  * [useCollectionValidators\<TItem, TValidatableViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionValidators)
+  * [useCollectionItemValidators\<TItem, TValidatableViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionItemValidators)
 * **React Components**
   * Input
