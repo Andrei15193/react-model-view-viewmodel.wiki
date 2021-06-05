@@ -20,7 +20,7 @@ function registerCollectionValidators<TItem, TValidatableViewModel extends IVali
 *
   * **selector**: [ValidatableSelectorCallback](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ValidatableSelectorCallback)\<_TItem_, _TValidatableViewModel_\>, a callback that selects a validatable from each item. The returned value must be the same for each item in particular in order to properly unsubscribe the event handlers.
   * **selector**: [ValidationConfigSelectorCallback](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ValidationConfigSelectorCallback)\<_TItem_, _TValidatableViewModel_\>, a callback that selects a validation config from each item. The returned target and triggers must be the same for each item in particular in order to properly unsubscribe the event handlers.
-* **validators**: ``readonly`` [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[CollectionItemValidatorCallback](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ValidatorCallback)\<_TValidatableViewModel_, _TItem_\>\>, the callback validators that handle validation for each item.
+* **validators**: ``readonly`` [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[CollectionItemValidatorCallback](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/CollectionItemValidatorCallback)\<_TValidatableViewModel_, _TItem_\>\>, the callback validators that handle validation for each item.
 
 ### Returns: [UnsubscribeCallback](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/UnsubscribeCallback)
 Returns a clean-up callback that unsubscribes all event registrations.
