@@ -10,4 +10,6 @@ To better understand what we want to build in this tutorial we should make a lis
 6. Be able to delete our todo items, once we complete them it may become crowded
 7. Be able to search in our list
 
-With our requirements in place, it's time to get started!
+We will be developing this application using TypeScript to take full advantage of its type checking with Webpack. Obviously, we will be using React since this is a React library, hehe. Some custom CSS will suffice, let the artist within come forth!
+
+With our requirements in place, it's time to get started! Next part is [ToDo List App Tutorial Part 2: Setup](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ToDo-List-App-Tutorial-Part-2:-Setup)
