@@ -1,4 +1,4 @@
-In [ToDo List App Tutorial Part 1: Requirements](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ToDo-List-App-Tutorial-Part-2:-Requirements) we've established what we want to do, now we need to do a little bit of project setup.
+In [ToDo List App Tutorial Part 1: Requirements](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ToDo-List-App-Tutorial-Part-1:-Requirements) we've established what we want to do, now we need to do a little bit of project setup.
 
 We will configure Webpack with all the tools we need and have a sample "Hello World!" application and start building from there. This may not be the most interesting part of the tutorial if you are already familiar with Webpack, the configuration done here is minimal. If you want to skip this part feel free to jump directly to [ToDo List App Tutorial Part 3: Adding a List of Items](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ToDo-List-App-Tutorial-Part-3:-Adding-a-List-of-Items), by the end of this part we will have a functioning React app that displays an underline "Hello World!".
 
