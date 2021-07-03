@@ -1,4 +1,4 @@
-In this part we will install the [react-model-view-viewmodel](https://www.npmjs.com/package/react-model-view-viewmodel) package and write our very first view model. As we go along I will explain concepts from the library to help familiarize with it.
+With [ToDo List App Tutorial Part 2: Setup](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ToDo-List-App-Tutorial-Part-2:-Setup) completed, it's time to start coding. In this part we will install the [react-model-view-viewmodel](https://www.npmjs.com/package/react-model-view-viewmodel) package and write our very first view model. As we go along I will explain concepts from the library to help familiarize with it.
 
 ```pwsh
 npm install --save react-model-view-viewmodel
