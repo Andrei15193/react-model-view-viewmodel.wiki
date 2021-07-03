@@ -14,7 +14,7 @@ npm install --save-dev webpack webpack-cli webpack-dev-server ts-loader typescri
 
 Next we will install our "normal" dependencies.
 
-```
+```pwsh
 npm install --save react react-dom
 ```
 
