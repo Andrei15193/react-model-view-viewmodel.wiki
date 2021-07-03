@@ -77,7 +77,7 @@ export function ToDoList(): JSX.Element {
     )
 }
 
-export interface IToDoListItemProps {
+interface IToDoListItemProps {
     readonly item: ToDoItem;
 }
 
