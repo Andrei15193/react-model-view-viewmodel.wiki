@@ -81,7 +81,7 @@ export function ToDoList(): JSX.Element {
     )
 }
 
-export interface IToDoListItemProps {
+interface IToDoListItemProps {
     readonly item: string;
 }
 
@@ -144,7 +144,7 @@ export function ToDoList(): JSX.Element {
     )
 }
 
-export interface IToDoListItemProps {
+interface IToDoListItemProps {
     readonly item: string;
 }
 
@@ -212,7 +212,7 @@ export function ToDoList(): JSX.Element {
     )
 }
 
-export interface IToDoListItemProps {
+interface IToDoListItemProps {
     readonly item: string;
 }
 
