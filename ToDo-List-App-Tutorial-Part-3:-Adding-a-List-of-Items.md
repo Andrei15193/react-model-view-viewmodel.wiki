@@ -195,7 +195,7 @@ Same as before, we need to watch for changes, this time for collection changes. 
 
 ```tsx
 import React, { useCallback, useRef } from "react";
-import { watchCollection, watchViewModel } from "react-model-view-viewmodel";
+import { watchCollection } from "react-model-view-viewmodel";
 import { ToDoListViewModel } from "../view-models/todo-list-view-model";
 
 export function ToDoList(): JSX.Element {
