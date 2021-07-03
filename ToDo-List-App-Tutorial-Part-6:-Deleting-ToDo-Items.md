@@ -106,4 +106,4 @@ export function ToDoList(): JSX.Element {
 }
 ```
 
-That's it for this part, it was easy enough. Next up is our final part of this tutorial, [ToDo List App Tutorial Part 7: Adding a Search Bar](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ToDo-List-App-Tutorial-Part-7:-Adding-a-Search-Bar).
+That's it for this part, it was easy enough. We are nearly finished next up we will be adding validation in [ToDo List App Tutorial Part 7: Adding form validation](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ToDo-List-App-Tutorial-Part-7:-Adding-form-validation).
