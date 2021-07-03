@@ -225,7 +225,7 @@ function ToDoListItem({ item }: IToDoListItemProps): JSX.Element {
 
 ----
 
-I don't know about you, but the application does not look that great, let's style this a bit. We will place the content in the centre in a 500px width box with a nice border and add a heading to our application.
+I don't know about you, but the application does not look that great, let's style this a bit. We will place the content in the centre in a 400px width box with a nice border and add a heading to our application.
 
 ```tsx
 import React from "react";
