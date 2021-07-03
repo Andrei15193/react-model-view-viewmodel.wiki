@@ -268,7 +268,7 @@ body > div#app {
     margin: 10px auto;
     border: 1px solid grey;
     border-radius: 30px;
-    padding: 10px;
+    padding: 10px 0 20px;
     width: 400px;
     overflow: hidden;
 }
@@ -276,6 +276,7 @@ body > div#app {
 body > div#app > div.todo-list-app-content {
     flex: 1 1 auto;
     overflow: auto;
+    padding: 0 10px;
 }
 
 body > div#app > h1 {
