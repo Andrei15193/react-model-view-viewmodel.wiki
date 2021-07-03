@@ -187,7 +187,7 @@ Now that that's done, it's time to create a form. As before, we can use the base
 Our form will be rather simple, we only have two fields. The description and the state.
 
 ```ts
-import type { IFormFieldViewModel } from "react-model-view-viewmodel";
+import type { FormFieldViewModel } from "react-model-view-viewmodel";
 import { FormFieldCollectionViewModel } from "react-model-view-viewmodel";
 import { ToDoItemState } from "../models/to-do-item-state";
 
@@ -198,9 +198,9 @@ export class ToDoItemFormViewModel extends FormFieldCollectionViewModel {
         this.state = this.addField("State", ToDoItemState.ToDo);
     }
 
-    public readonly description: IFormFieldViewModel<string>;
+    public readonly description: FormFieldViewModel<string>;
 
-    public readonly state: IFormFieldViewModel<ToDoItemState>;
+    public readonly state: FormFieldViewModel<ToDoItemState>;
 }
 ```
 
