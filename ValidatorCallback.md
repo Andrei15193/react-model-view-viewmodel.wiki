@@ -12,5 +12,5 @@ type ValidatorCallback<TValidatable extends IValidatable> = (validatable: TValid
 ### Parameters
 * **validatable**: _TValidatable_, the object being validated.
 
-### Returns: [string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) or [undefined](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined)
+### Returns: [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) or [undefined](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined)
 Returns an error message (or translation key) providing information as to why the validatable is invalid.

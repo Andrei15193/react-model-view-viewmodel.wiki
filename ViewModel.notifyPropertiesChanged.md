@@ -9,5 +9,5 @@ protected notifyPropertiesChanged(changedProperty: string, ...otherChangedProper
 ```
 
 ### Parameters
-* **changedProperty**: [string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String), the name of the property that may have changed.
-* **otherChangedProperties**: ``readonly`` [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)\>, the name of other properties that may have changed.
+* **changedProperty**: [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String), the name of the property that may have changed.
+* **otherChangedProperties**: ``readonly`` [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)\>, the name of other properties that may have changed.

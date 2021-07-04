@@ -15,5 +15,5 @@ type CollectionItemValidatorCallback<TValidatable extends IValidatable, TItem> =
 * **item**: _TItem_, the item from which the validatable has been selected.
 * **collection**: ``readonly`` [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)\<_TItem_\>, the collection to which the item belongs.
 
-### Returns: [string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) or [undefined](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined)
+### Returns: [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) or [undefined](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined)
 Returns an error message (or translation key) providing information as to why the validatable is invalid.

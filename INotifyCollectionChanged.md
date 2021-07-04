@@ -10,4 +10,6 @@ interface INotifyCollectionChanged<TItem>
 * **TItem**: the type of items the collection contains.
 
 ### Properties
-* **[colllectionChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyCollectionChanged.colllectionChanged)**: an event that is raised when the collection changed.
+* **[itemAdded](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyCollectionChanged.itemAdded)**: an event that is raised when an item is added to the collection.
+* **[itemRemoved](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyCollectionChanged.itemRemoved)**: an event that is raised when an item is removed from the collection.
+* **[collectionChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyCollectionChanged.collectionChanged)**: an event that is raised when the collection changed.

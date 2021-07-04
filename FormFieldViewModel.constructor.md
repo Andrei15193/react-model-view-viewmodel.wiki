@@ -9,5 +9,5 @@ public constructor(name: string, initalValue: TValue)
 ```
 
 ### Parameters
-* **name**: [string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String), the name of the field.
+* **name**: [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String), the name of the field.
 * **initalValue**: _TValue_, the initial value of the field.

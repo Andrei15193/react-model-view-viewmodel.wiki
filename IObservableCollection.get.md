@@ -7,7 +7,7 @@ get(index: number): TItem
 ```
 
 ### Parameters
-* **index**: [number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number), the index from which to retrieve an item.
+* **index**: [Number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number), the index from which to retrieve an item.
 
 ### Returns: _TItem_
 Returns the item at the provided ``index``.

@@ -8,3 +8,6 @@ clear(): TItem[]
 
 ### Returns: [_TItem_\[\]](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)
 An array containing the elements that were deleted.
+
+### See
+* [Array.splice](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)

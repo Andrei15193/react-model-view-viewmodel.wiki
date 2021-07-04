@@ -3,7 +3,7 @@
 A flag indicating whether the field is invalid. Generally, when there is an associated error message.
 
 This is a read-only property.  
-Property type: [boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+Property type: [Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
 
 ```typescript
 readonly isInvalid: boolean

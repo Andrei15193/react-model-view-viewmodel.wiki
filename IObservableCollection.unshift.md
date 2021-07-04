@@ -9,5 +9,8 @@ unshift(...items: readonly TItem[]): number
 ### Parameters
 * **items**: ``readonly`` [_TItem_\[\]](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array), elements to insert at the start of the collection.
 
-### Returns: [number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number)
+### Returns: [Number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number)
 Returns the new length of the collection.
+
+### See
+* [Array.unshift](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)

@@ -7,7 +7,7 @@ set(index: number, item: TItem): void
 ```
 
 ### Parameters
-* **index**: [number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number), the index to which to set the item.
+* **index**: [Number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number), the index to which to set the item.
 * **item**: _TItem_, the item to set.
 
 ### Throws: [RangeError](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/RangeError)

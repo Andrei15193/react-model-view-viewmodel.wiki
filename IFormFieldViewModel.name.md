@@ -3,7 +3,7 @@
 The name of the field.
 
 This is a read-only property.  
-Property type: [string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)
+Property type: [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)
 
 ```typescript
 readonly name: string

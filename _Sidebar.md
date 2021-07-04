@@ -8,13 +8,18 @@
 [IEventHandler](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEventHandler)  
 [INotifyPropertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyPropertiesChanged)  
 [INotifyCollectionChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyCollectionChanged)  
+[IItemAddedEventArgs](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IItemAddedEventArgs)  
+[IItemRemovedEventArgs](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IItemRemovedEventArgs)  
+[ICollectionChange](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ICollectionChange)  
+[ItemRemovedCallback](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ItemRemovedCallback)  
 [ICollectionChange](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ICollectionChange)  
 [DispatchEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent)
 
 **Observable Collection**  
 [IReadOnlyObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyObservableCollection)  
 [IObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IObservableCollection)  
-[observableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/observableCollection)
+[ReadOnlyObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ReadOnlyObservableCollection)  
+[ObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ObservableCollection)
 
 **ViewModels**  
 [ViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel)

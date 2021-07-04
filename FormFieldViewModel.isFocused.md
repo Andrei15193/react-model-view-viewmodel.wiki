@@ -3,7 +3,7 @@
 A flag indicating whether the field is focused.
 
 This is a public read-write property.  
-Property type: [boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+Property type: [Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
 
 ```typescript
 public isFocused: boolean
