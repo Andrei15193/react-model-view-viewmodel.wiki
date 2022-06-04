@@ -2,7 +2,7 @@ A library for developing React applications using Model-View-ViewModel inspired 
 
 ### Motivation
 
-Model-View-ViewModel is an alternative architectural pattern for designing and developing user interfaces to Flux. Similar wtih Flux, MVVM is a pattern which can have multiple implementations. For instance, implementations of Flux are Redux and MobX, as well as VueX. The patterns are not constrained to languages, but rather to the concepts that they use.
+Model-View-ViewModel is an alternative to Flux, an architectural pattern for designing and developing user interfaces. Similar with Flux, MVVM is a pattern which can have multiple implementations. For instance, implementations of Flux are Redux and MobX, as well as VueX. The patterns are not constrained to languages, but rather to the concepts that they use.
 
 Most Single-Page Applications use a Flux implementations because it solves a number of issues while introducing others (stale data being one of them). MVVM is not fault free, it is an alternative to Flux. Choosing one over the other inherently means choosing the issues that the chosen pattern comes with, this is why it is important to know about them and know which one to pick based on the application that is being developed and eventually have libraries or frameworks that implement these patterns so we do not have to start from scratch every time.
 
