@@ -11,7 +11,7 @@ protected splice(start: number, deleteCount?: number, ...items: readonly TItem[]
 ### Parameters
 * **start**: [Number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number), the zero-based location in the collection from which to start removing elements.
 * **deleteCount**: [Number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number), optional, the number of elements to remove.
-* **items**: [_TItem_\[\]](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array), optional, the items to insert at the given start location.
+* **items**: `readonly` [_TItem_\[\]](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array), optional, the items to insert at the given start location.
 
 ### Returns: [_TItem_\[\]](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)
 An array containing the elements that were deleted.
