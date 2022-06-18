@@ -172,10 +172,10 @@ An alternative would be to use an [IObservableCollection](https://github.com/And
 
 ```ts
 import type { IObservableCollection, IReadOnlyObservableCollection } from "react-model-view-viewmodel";
-import { observableCollection, ViewModel } from "react-model-view-viewmodel";
+import { ObservableCollection, ViewModel } from "react-model-view-viewmodel";
 
 export class ToDoListViewModel extends ViewModel {
-    private readonly _items: IObservableCollection<string> = observableCollection<string>();
+    private readonly _items: IObservableCollection<string> = new ObservableCollection<string>();
 
     public get items(): IReadOnlyObservableCollection<string> {
         return this._items;
