@@ -31,12 +31,12 @@ Let's update the todo list view model as well.
 
 ```ts
 import type { IObservableCollection, IReadOnlyObservableCollection } from "react-model-view-viewmodel";
-import { observableCollection, ViewModel } from "react-model-view-viewmodel";
+import { ObservableCollection, ViewModel } from "react-model-view-viewmodel";
 import { ToDoItemState } from "../models/to-do-item-state";
 import { ToDoItem } from "../models/todo-item";
 
 export class ToDoListViewModel extends ViewModel {
-    private readonly _items: IObservableCollection<ToDoItem> = observableCollection<ToDoItem>();
+    private readonly _items: IObservableCollection<ToDoItem> = new ObservableCollection<ToDoItem>();
 
     public get items(): IReadOnlyObservableCollection<ToDoItem> {
         return this._items;
@@ -418,11 +418,11 @@ The only thing left to do is to change the `load` method in our todo list view m
 
 ```ts
 import type { IObservableCollection, IReadOnlyObservableCollection } from "react-model-view-viewmodel";
-import { observableCollection, ViewModel } from "react-model-view-viewmodel";
+import { ObservableCollection, ViewModel } from "react-model-view-viewmodel";
 import { ToDoItem } from "../models/todo-item";
 
 export class ToDoListViewModel extends ViewModel {
-    private readonly _items: IObservableCollection<ToDoItem> = observableCollection<ToDoItem>();
+    private readonly _items: IObservableCollection<ToDoItem> = new ObservableCollection<ToDoItem>();
 
     public get items(): IReadOnlyObservableCollection<ToDoItem> {
         return this._items;
