@@ -205,12 +205,12 @@ And now to update the todo list view model.
 
 ```ts
 import type { IObservableCollection, IReadOnlyObservableCollection } from "react-model-view-viewmodel";
-import { observableCollection, ViewModel } from "react-model-view-viewmodel";
+import { ObservableCollection, ViewModel } from "react-model-view-viewmodel";
 import { ToDoItem } from "../models/todo-item";
 import { ToDoItemViewModel } from "./todo-item-view-model";
 
 export class ToDoListViewModel extends ViewModel {
-    private readonly _items: IObservableCollection<ToDoItemViewModel> = observableCollection<ToDoItemViewModel>();
+    private readonly _items: IObservableCollection<ToDoItemViewModel> = new ObservableCollection<ToDoItemViewModel>();
 
     public get items(): IReadOnlyObservableCollection<ToDoItemViewModel> {
         return this._items;
