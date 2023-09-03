@@ -13,7 +13,7 @@
 [ICollectionChange](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ICollectionChange)  
 [ItemRemovedCallback](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ItemRemovedCallback)  
 [ICollectionChange](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ICollectionChange)  
-[DispatchEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DispatchEvent)
+[EventDispatcher](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/EventDispatcher)
 
 **Observable Collection**  
 [IReadOnlyObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyObservableCollection)  
@@ -26,6 +26,7 @@
 
 **Forms**  
 [IFormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel)  
+[IFormFieldViewModelConfig](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModelConfig)  
 [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel)  
 [FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel)
 
@@ -44,16 +45,11 @@
 
 **React Hooks**  
 [EventHandler](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/EventHandler)  
-[watchEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchEvent)  
-[watchCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchCollection)  
-[watchViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchViewModel)  
+[useEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useEvent)  
 [ViewModelType](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelType)  
-[useViewModelType](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelType)  
 [ViewModelFactory](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelFactory)  
-[useViewModelFactory](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelFactory)  
+[useViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/watchViewModel)  
+[useObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useObservableCollection)  
 [useValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useValidators)  
 [useCollectionValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionValidators)  
 [useCollectionItemValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionItemValidators)
-
-**React Components**  
-[Input](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/Input)

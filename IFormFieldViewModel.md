@@ -15,5 +15,3 @@ interface IFormFieldViewModel<TValue> extends INotifyPropertiesChanged, IReadOnl
 * **[name](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel.name)**: the name of the field.
 * **[initialValue](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel.initialValue)**: the initial value of the field. Useful in scenarios where the input should be highlighted if the field has changed.
 * **[value](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel.value)**: the current value of the field.
-* **[isTouched](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel.isTouched)**: a flag indicating whether the field has been touched. Useful for cases when the error message should be displayed only if the field has been touched.
-* **[isFocused](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel.isFocused)**: a flag indicating whether the field is focused.

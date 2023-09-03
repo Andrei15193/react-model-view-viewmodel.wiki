@@ -1,5 +1,13 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel) / addField\<TValue\> method
 
+----
+
+### DEPRECATED!
+
+In future versions this method will be removed. It was introduced mostly for utility purposes, however there are beter ways of adding fields, see [create](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel.create).
+
+----
+
 Registers a new [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) having the provided initial value and returns it.
 
 This is a protected method.

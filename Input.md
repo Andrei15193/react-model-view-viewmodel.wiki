@@ -1,5 +1,13 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / Input\<TValue\> component
 
+----
+
+### DEPRECATED!
+
+In future versions this component will be removed. This was only added to handle the [IFormFieldViewModel.isFocused](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel.isFocused), however this is not something view models should handle.
+
+----
+
 A helper component for binding the focus events to the field.
 
 ```xml

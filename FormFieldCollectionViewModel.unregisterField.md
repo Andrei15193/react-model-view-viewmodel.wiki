@@ -1,12 +1,12 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel) / unregisterField\<TValue\> method
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel) / unregisterField method
 
-Unregisters the provided [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel).
+Unregisters the provided field.
 
 This is a protected method.
 
 ```typescript
-protected unregisterField<TValue>(field: FormFieldViewModel<TValue>): void
+protected unregisterField(field: TFormFieldViewModel): void
 ```
 
 ### Parameters
-* **field**: [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel), the previously registered field.
+* **field**: _TFormFieldViewModel_, the previously registered field.

@@ -1,15 +1,15 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel) / registerField\<TValue\> method
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel) / registerField method
 
-Registers the provided [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) and returns it.
+Registers the provided field and returns it.
 
 This is a protected method.
 
 ```typescript
-protected registerField<TValue>(field: FormFieldViewModel<TValue>): FormFieldViewModel<TValue>
+protected registerField(field: TFormFieldViewModel): TFormFieldViewModel
 ```
 
 ### Parameters
-* **field**: [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel), the field to register.
+* **field**: _TFormFieldViewModel_, the field to register.
 
-### Returns: [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel)
-Returns the provided [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) that has been registered.
+### Returns: _TFormFieldViewModel_
+Returns the provided field that has been registered.

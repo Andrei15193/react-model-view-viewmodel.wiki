@@ -1,5 +1,13 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / watchEvent\<TEventArgs\> hook
 
+----
+
+### DEPRECATED!
+
+In future versions this hook will be removed, switch to [useEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useEvent).
+
+----
+
 Watches the event for changes, whenever the event is raised the callback will be invoked. The callback is not part of the hook dependencies, only the event is.
 
 ```typescript

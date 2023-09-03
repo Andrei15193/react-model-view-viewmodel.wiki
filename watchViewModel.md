@@ -1,5 +1,13 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / watchViewModel\<TViewModel\> hook
 
+----
+
+### DEPRECATED!
+
+In future versions this hook will be removed, switch to [useViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModel).
+
+----
+
 Watches the view model for changes, requesting a render when it does. The view model and watched properties are part of the hook dependencies.
 
 ```typescript

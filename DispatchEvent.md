@@ -1,5 +1,13 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / DispatchEvent\<TEventArgs\> class
 
+----
+
+### DEPRECATED!
+
+In future versions this class will be removed, switch to [EventDispatcher](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/EventDispatcher), this is only a rename.
+
+----
+
 A base implementation of an event. To avoid misuse, declare a private event of this type and expose it as an [IEvent\<_TEventArgs_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
 
 Implements [IEvent\<_TEventArgs_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).

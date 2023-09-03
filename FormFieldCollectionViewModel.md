@@ -1,4 +1,4 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / FormFieldCollectionViewModel class
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / FormFieldCollectionViewModel\<TFormFieldViewModel\> class
 
 Represents a collection of fields. Typically, this is a enough to represent a form, however for a complex user form multiple such collections can be used as sections that make up the entire form.
 
@@ -8,8 +8,11 @@ Implements  [IValidatable](https://github.com/Andrei15193/react-model-view-viewm
 This is an abstract class.
 
 ```typescript
-abstract class FormFieldCollectionViewModel extends ViewModel implements IValidatable
+abstract class FormFieldCollectionViewModel<TFormFieldViewModel extends IFormFieldViewModel<any> = FormFieldViewModel<any>> extends ViewModel implements IValidatable
 ```
+
+### Template Parameters
+* **TFormFieldViewModel**: optional, the type of fields the form contains. Defaults to [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel).
 
 ### Properties
 * **[fields](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.fields)**: a collection of registered fields.
@@ -19,6 +22,6 @@ abstract class FormFieldCollectionViewModel extends ViewModel implements IValida
 
 ### Methods
 
-* **[addField\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.addField)**: registers a new [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) having the provided initial value and returns it.
-* **[registerField\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.registerField)**: registers the provided [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) and returns it.
-* **[unregisterField\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.unregisterField)**: unregisters the provided [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel).
+* **[create\<TFormFieldViewModel, TFormFields\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.create)**: static, Initializes a new form with the given fields.
+* **[registerField](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.registerField)**: registers the provided field and returns it.
+* **[unregisterField](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.unregisterField)**: unregisters the provided field.
