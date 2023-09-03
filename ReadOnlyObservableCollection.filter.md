@@ -2,8 +2,10 @@
 
 Creates a new JavaScript [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array) containing only the items for which the provided `predicate` evaluates to `true`.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-filter(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean): TItem[]
+public filter(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean): TItem[]
 ```
 
 ### Parameters
@@ -25,8 +27,10 @@ A new [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global
 
 Creates a new JavaScript [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array) containing only the items for which the provided `predicate` evaluates to `true`.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-filter<TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean, thisArg: TContext): TItem[]
+public filter<TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean, thisArg: TContext): TItem[]
 ```
 
 ### Template Parameters
@@ -52,8 +56,10 @@ A new [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global
 
 Creates a new JavaScript [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array) containing only the items for which the provided `predicate` evaluates to `true`.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-filter<TResult extends TItem>(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => item is TResult): TResult[]
+public filter<TResult extends TItem>(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => item is TResult): TResult[]
 ```
 
 ### Template Parameters
@@ -79,8 +85,10 @@ A new [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global
 
 Creates a new JavaScript [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array) containing only the items for which the provided `predicate` evaluates to `true`.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-filter<TResult extends TItem, TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => item is TResult, thisArg: TContext): TResult[]
+public filter<TResult extends TItem, TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => item is TResult, thisArg: TContext): TResult[]
 ```
 
 ### Template Parameters

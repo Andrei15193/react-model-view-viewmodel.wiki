@@ -2,7 +2,7 @@
 
 The name of the field.
 
-This is a public read-write property.  
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) read-write property.  
 Property type: [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)
 
 ```typescript

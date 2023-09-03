@@ -2,7 +2,7 @@
 
 Initializes a new instance of the [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) class.
 
-This is a public constructor.
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) constructor.
 
 ```typescript
 public constructor(config: IFormFieldViewModelConfig<TValue>)
@@ -19,7 +19,7 @@ In future versions this constructor will be removed, switch to **config approach
 
 Initializes a new instance of the [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) class.
 
-This is a public constructor.
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) constructor.
 
 ```typescript
 public constructor(name: string, initalValue: TValue)

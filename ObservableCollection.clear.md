@@ -2,8 +2,10 @@
 
 Clears the contents of the collection and returns the removed items, similar to calling ``splice(0, collection.length)``.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-clear(): TItem[]
+public clear(): TItem[]
 ```
 
 ### Returns: [_TItem_\[\]](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)

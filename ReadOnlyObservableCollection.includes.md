@@ -2,8 +2,10 @@
 
 Checks whether the provided item is contained by the collection.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-includes(searchElement: TItem, fromIndex?: number): boolean
+public includes(searchElement: TItem, fromIndex?: number): boolean
 ```
 
 ### Parameters

@@ -2,7 +2,7 @@
 
 Gets the number of items in the collection.
 
-This is a read-only property.  
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) read-only property.  
 Property type: [Number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number)
 
 ```typescript

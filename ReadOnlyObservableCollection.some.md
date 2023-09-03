@@ -2,8 +2,10 @@
 
 Checks whether some elements in the collection fulfil a given condition.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-some(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean): boolean;
+public some(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean): boolean;
 ```
 
 ### Parameters

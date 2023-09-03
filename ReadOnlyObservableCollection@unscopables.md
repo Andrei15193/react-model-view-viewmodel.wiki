@@ -2,8 +2,10 @@
 
 Returns an object specifying how properties are handled inside a `with` statement.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-readonly [Symbol.unscopables]: any
+public readonly [Symbol.unscopables]: any
 ```
 
 ### Returns

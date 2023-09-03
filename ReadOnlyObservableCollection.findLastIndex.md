@@ -2,8 +2,10 @@
 
 Returns the index of the last item for which the provided `predicate` evaluated to `true`, if no item can be found then `-1` is returned.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-findLastIndex(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean): number
+public findLastIndex(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean): number
 ```
 
 ### Parameters
@@ -25,8 +27,10 @@ Returns the index of the last item for which the provided `predicate` evaluates 
 
 Returns the index of the last item for which the provided `predicate` evaluated to `true`, if no item can be found then `-1` is returned.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-findLastIndex<TContext>(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean, thisArg: TContext): number
+public findLastIndex<TContext>(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean, thisArg: TContext): number
 ```
 
 ### Template Parameters

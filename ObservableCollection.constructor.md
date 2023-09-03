@@ -2,8 +2,10 @@
 
 Initializes a new instance of the [ObservableCollection\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ObservableCollection) class.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) constructor.
+
 ```typescript
-constructor(...items: readonly TItem[])
+public constructor(...items: readonly TItem[])
 ```
 
 ### Parameters

@@ -2,7 +2,7 @@
 
 Initializes a new form with the given fields.
 
-This is a public static method.
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) static method.
 
 ```typescript
 public static create<TFormFieldViewModel extends IFormFieldViewModel<any>, TFormFields extends FormFieldSet<TFormFieldViewModel>>(fields: TFormFields): FormFieldCollectionViewModel<TFormFieldViewModel> & TFormFields

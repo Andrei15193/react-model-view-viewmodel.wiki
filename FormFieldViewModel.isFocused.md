@@ -10,7 +10,7 @@ In future versions this flag will be removed. The focus state of an input elemen
 
 A flag indicating whether the field is focused.
 
-This is a public read-write property.  
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) read-write property.  
 Property type: [Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
 
 ```typescript

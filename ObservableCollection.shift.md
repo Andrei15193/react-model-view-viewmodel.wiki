@@ -2,8 +2,10 @@
 
 Removes the first element from the collection and returns it. If the collection is empty, undefined is returned.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-shift(): TItem | undefined
+public shift(): TItem | undefined
 ```
 
 ### Returns: _TItem_

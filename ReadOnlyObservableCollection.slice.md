@@ -2,8 +2,10 @@
 
 Returns a new JavaScript [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array) containing the elements starting at the provided `start` index up to, but not including, the provided `end` index.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-slice(start?: number, end?: number): TItem[]
+public slice(start?: number, end?: number): TItem[]
 ```
 
 ### Parameters

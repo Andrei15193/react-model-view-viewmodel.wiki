@@ -2,7 +2,7 @@
 
 Dispatches a notification to all subscribers.
 
-This is a public method.
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
 
 ```typescript
 public unsubscribe(eventHandler: IEventHandler<TEventArgs>): void

@@ -2,8 +2,10 @@
 
 Resets the contents of the collection by clearing it and setting the provided items. Returns the new length of the collection. Similar to calling `collection.splice(0, collection.length, ...items)`.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-reset(...items: readonly TItem[]): number
+public reset(...items: readonly TItem[]): number
 ```
 
 ### Parameters

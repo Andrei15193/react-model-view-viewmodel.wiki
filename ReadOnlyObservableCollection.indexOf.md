@@ -2,8 +2,10 @@
 
 Returns the first index of an item, or `-1` if none can be found.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-indexOf(searchElement: TItem, fromIndex?: number): number
+public indexOf(searchElement: TItem, fromIndex?: number): number
 ```
 
 ### Parameters

@@ -2,8 +2,10 @@
 
 Merges the current collection with the given [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array) and returns a new JavaScript [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array).
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-concat(...items: readonly TItem[]): TItem[]
+public concat(...items: readonly TItem[]): TItem[]
 ```
 
 ### Parameters
@@ -19,8 +21,10 @@ Returns a new [Array](https://developer.mozilla.org/docs/Web/JavaScript/Referenc
 
 Merges the current collection with the given [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)s and returns a new JavaScript [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array).
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-concat(...items: readonly ConcatArray<TItem>[]): TItem[]
+public concat(...items: readonly ConcatArray<TItem>[]): TItem[]
 ```
 
 ### Parameters

@@ -2,7 +2,7 @@
 
 The current value of the field.
 
-This is a public read-write property.  
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) read-write property.  
 Property type: _TValue_
 
 ```typescript

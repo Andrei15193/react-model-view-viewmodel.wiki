@@ -2,8 +2,10 @@
 
 Returns the last item for which the provided `predicate` evaluated to `true`, if no item can be found then `undefined` is returned.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-findLast(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean): TItem | undefined
+public findLast(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean): TItem | undefined
 ```
 
 ### Parameters
@@ -25,8 +27,10 @@ Returns the last item for which the provided `predicate` evaluates to `true`; ot
 
 Returns the last item for which the provided `predicate` evaluated to `true`, if no item can be found then `undefined` is returned.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-findLast<TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean, thisArg: TContext): TItem | undefined
+public findLast<TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean, thisArg: TContext): TItem | undefined
 ```
 
 ### Template Parameters
@@ -52,8 +56,10 @@ Returns the last item for which the provided `predicate` evaluates to `true`; ot
 
 Returns the last item for which the provided `predicate` evaluated to `true`, if no item can be found then `undefined` is returned.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-findLast<TResult extends TItem>(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => item is TResult): TResult | undefined
+public findLast<TResult extends TItem>(predicate: (item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => item is TResult): TResult | undefined
 ```
 
 ### Template Parameters
@@ -79,8 +85,10 @@ Returns the last item for which the provided `predicate` evaluates to `true`; ot
 
 Returns the last item for which the provided `predicate` evaluated to `true`, if no item can be found then `undefined` is returned.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-findLast<TResult extends TItem, TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => item is TResult, thisArg: TContext): TResult | undefined
+public findLast<TResult extends TItem, TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => item is TResult, thisArg: TContext): TResult | undefined
 ```
 
 ### Template Parameters

@@ -2,8 +2,10 @@
 
 Checks whether all elements in the collection fulfil a given condition.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-every(predicate: (item: TItem, index: number, array: IReadOnlyObservableCollection<TItem>) => boolean): boolean
+public every(predicate: (item: TItem, index: number, array: IReadOnlyObservableCollection<TItem>) => boolean): boolean
 ```
 
 ### Parameters
@@ -25,8 +27,10 @@ Returns `true` if the provided `predicate` is `true` for all items; otherwise `f
 
 Checks whether all elements in the collection fulfil a given condition.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-every<TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean, thisArg: TContext): boolean
+public every<TContext>(predicate: (this: TContext, item: TItem, index: number, collection: IReadOnlyObservableCollection<TItem>) => boolean, thisArg: TContext): boolean
 ```
 
 ### Template Parameters

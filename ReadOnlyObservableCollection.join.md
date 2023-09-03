@@ -2,8 +2,10 @@
 
 Aggregates the contained items into a [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) placing the provided `separator` between them.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-join(separator?: string): string
+public join(separator?: string): string
 ```
 
 ### Parameters

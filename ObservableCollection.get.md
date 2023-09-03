@@ -2,8 +2,10 @@
 
 Gets the item at the provided ``index``.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-get(index: number): TItem
+public get(index: number): TItem
 ```
 
 ### Parameters

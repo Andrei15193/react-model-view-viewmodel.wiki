@@ -2,7 +2,7 @@
 
 Unsubscribes the given ``eventHandler`` to the event. The exact same object that was used to subscribe to the event must be passed as well.
 
-This is a public method.
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
 
 ```typescript
 public unsubscribe(eventHandler: IEventHandler<TEventArgs>): void

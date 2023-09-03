@@ -2,8 +2,10 @@
 
 Returns an [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array) iterator containing all the items in the collection.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-[Symbol.iterator](): IterableIterator<TItem>
+public [Symbol.iterator](): IterableIterator<TItem>
 ```
 
 ### Returns: [_TItem_\[\]](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array) array iterator

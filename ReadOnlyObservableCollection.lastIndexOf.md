@@ -2,8 +2,10 @@
 
 Returns the last index of an item, or `-1` if none can be found.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-lastIndexOf(searchElement: TItem, fromIndex?: number): number
+public lastIndexOf(searchElement: TItem, fromIndex?: number): number
 ```
 
 ### Parameters

@@ -2,7 +2,7 @@
 
 Unregisters the provided field.
 
-This is a protected method.
+This is a [protected](https://www.typescriptlang.org/docs/handbook/2/classes.html#protected) method.
 
 ```typescript
 protected unregisterField(field: TFormFieldViewModel): void

@@ -2,7 +2,7 @@
 
 Registers the provided field and returns it.
 
-This is a protected method.
+This is a [protected](https://www.typescriptlang.org/docs/handbook/2/classes.html#protected) method.
 
 ```typescript
 protected registerField(field: TFormFieldViewModel): TFormFieldViewModel

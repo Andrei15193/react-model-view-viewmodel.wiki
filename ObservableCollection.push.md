@@ -2,8 +2,10 @@
 
 Appends new elements to the end of the collection, and returns the new length of the collection.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-push(...items: readonly TItem[]): number
+public push(...items: readonly TItem[]): number
 ```
 
 ### Parameters

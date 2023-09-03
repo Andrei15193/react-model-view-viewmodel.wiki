@@ -2,8 +2,10 @@
 
 Aggregates the collection to a single item.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-reduce(callbackfn: (previousValue: TItem, currentItem: TItem, currentIndex: number, array: readonly TItem[]) => TItem): TItem
+public reduce(callbackfn: (previousValue: TItem, currentItem: TItem, currentIndex: number, array: readonly TItem[]) => TItem): TItem
 ```
 
 ### Parameters
@@ -26,8 +28,10 @@ Returns a single aggregated item.
 
 Aggregates the collection to a single value.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-reduce<TResult>(callbackfn: (previousValue: TResult, currentItem: TItem, currentIndex: number, array: readonly TItem[]) => TResult, initialValue: TResult): TResult
+public reduce<TResult>(callbackfn: (previousValue: TResult, currentItem: TItem, currentIndex: number, array: readonly TItem[]) => TResult, initialValue: TResult): TResult
 ```
 
 ### Template Parameters

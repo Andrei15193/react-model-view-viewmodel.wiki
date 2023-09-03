@@ -1,6 +1,6 @@
 ###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / EventDispatcher\<TEventArgs\> class
 
-A base implementation of an event. To avoid misuse, declare a private event of this type and expose it as an [IEvent\<_TEventArgs_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
+A base implementation of an event. To avoid misuse, declare a [private](https://www.typescriptlang.org/docs/handbook/2/classes.html#private) event of this type and expose it as an [IEvent\<_TEventArgs_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
 
 Implements [IEvent\<_TEventArgs_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent).
 

@@ -2,8 +2,10 @@
 
 Removes and/or adds elements to the collection and returns the deleted elements.
 
+This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) method.
+
 ```typescript
-splice(start: number, deleteCount?: number, ...items: readonly TItem[]): TItem[]
+public splice(start: number, deleteCount?: number, ...items: readonly TItem[]): TItem[]
 ```
 
 ### Parameters

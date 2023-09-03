@@ -10,7 +10,7 @@ In future versions this method will be removed. It was introduced mostly for uti
 
 Registers a new [FormFieldViewModel\<_TValue_\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel) having the provided initial value and returns it.
 
-This is a protected method.
+This is a [protected](https://www.typescriptlang.org/docs/handbook/2/classes.html#protected) method.
 
 ```typescript
 protected addField<TValue>(name: string, initialValue: TValue): FormFieldViewModel<TValue>
