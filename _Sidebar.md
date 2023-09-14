@@ -51,7 +51,7 @@
 [useEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useEvent)  
 [ViewModelType](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelType)  
 [ViewModelFactory](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelFactory)  
-[useViewModel\<TViewModel, TConstructorArgs\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModel)  
+[useViewModel\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModel)  
 [useViewModelMemo\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelMemo)  
 [useObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useObservableCollection)  
 [useValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useValidators)  
