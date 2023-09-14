@@ -1,7 +1,7 @@
 **[Motivation](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#motivation)**  
 **[Overview](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#overview)**  
-**[Tutorials](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#tutorials)**  
-[ToDo List App](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#todo-list-app)  
+**[Guides and Tutorials](https://github.com/Andrei15193/react-model-view-viewmodel/discussions/categories/guides-and-tutorials)**
+
 **[API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api)**  
 **Events**  
 [IEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IEvent)  
