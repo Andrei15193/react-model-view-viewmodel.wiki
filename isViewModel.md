@@ -1,4 +1,4 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / isViewModel\<TViewModel\> hook
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / isViewModel\<TViewModel\> function
 
 Checkes whether the provided instance is a view model (implements [INotifyPropertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/INotifyPropertiesChanged)).
 
