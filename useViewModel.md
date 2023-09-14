@@ -42,26 +42,6 @@ Returns the initialized view model instance.
 
 ----
 
-Creates a new instance of a view model using the provided callback and watches for property changes.
-
-```typescript
-function useViewModel<TViewModel extends INotifyPropertiesChanged>(
-    viewModelFactory: ViewModelFactory<TViewModel>,
-    deps: DependencyList,
-    watchedProperties?: readonly (keyof TViewModel)[]
-): TViewModel
-```
-
-### Parameters
-* **viewModelFactory**: [ViewModelFactory](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelFactory)\<_TViewModel_\>, a callback that provides the view model instance.
-* **deps**: _DependencyList_, dependencies of the callback, whenever these change the callback is called again, similar to [useMemo](https://react.dev/reference/react/useMemo).
-* **watchedProperties**: ``readonly`` [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)\<``keyof`` _TViewModel_\>, optional, when provided, a render will be requested when only one of these properties has changed.
-
-### Returns: _TViewModel_
-Returns the initialized view model instance.
-
-----
-
 ### Examples
 
 For instance, view models that perform API calls usually require a constructor parameter for an object that can perform this task. This helps with testing as well since we would be able to provide a mock or a stub and mimic the API call.
@@ -128,13 +108,13 @@ function MyComponent({ entityId }: IMyComponentProps): JSX.Element {
 }
 ```
 
-There may be cases when we do not want to create a new instance whenever constructor arguments change. In this case and similar we can use the callback overload which allows us to specify the dependencies for when we do want a new instance to be created.
+There may be cases when we do not want to create a new instance whenever constructor arguments change. In this case we can use [useViewModelMemo\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelMemo). This is a very simple hook that creates an instance using [useMemo](https://react.dev/reference/react/useMemo) and watches the result view model for changes.
 
 For instance, if we know we get a new instance of the API service whenever we call the related function we can remove this from the deps. This would also imply that we are not dealing with a custom hook when retrieving this service otherwise its state would be handled inside the function.
 
 ```typescript
 function MyComponent({ entityId }: IMyComponentProps): JSX.Element {
-    const viewModel = useViewModel(
+    const viewModel = useViewModelMemo(
         () => {
             const apiService = getApiService();
 
