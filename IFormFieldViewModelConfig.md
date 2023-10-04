@@ -3,7 +3,7 @@
 Represents a base form field, in most scenarios this should be enough to cover all necessary form requirements.
 
 ```typescript
-interface IFormFieldViewModelConfig<TValue> {
+export interface IFormFieldViewModelConfig<TValue, TFormField extends IFormFieldViewModel<TValue> = FormFieldViewModel<TValue>> {
   readonly name: string;
   readonly initialValue: TValue;
   readonly validationConfig?: Omit<IValidationConfig<FormFieldViewModel<TValue>>, "target">;
@@ -13,6 +13,7 @@ interface IFormFieldViewModelConfig<TValue> {
 
 ### Template Parameters
 * **TValue**: the type of values the field contains.
+* **TFormField**: the type of field validators require. Must implement [IFormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel), defaults to [FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel).
 
 ### Properties
 * **name**: [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String), required, the name of the field.

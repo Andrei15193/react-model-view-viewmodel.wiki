@@ -3,11 +3,11 @@
 Represents a validator callback.
 
 ```typescript
-type ValidatorCallback<TValidatable extends IValidatable> = (validatable: TValidatable) => string | undefined
+type ValidatorCallback<TValidatable extends IReadOnlyValidatable> = (validatable: TValidatable) => string | undefined
 ```
 
 ### Template Parameters
-* **TValidatable**: the type of validatable objects to validate. Must implement [IValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IValidatable).
+* **TValidatable**: the type of validatable objects to validate. Must implement [IReadOnlyValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyValidatable).
 
 ### Parameters
 * **validatable**: _TValidatable_, the object being validated.

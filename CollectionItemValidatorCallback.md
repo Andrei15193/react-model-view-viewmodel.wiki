@@ -3,11 +3,11 @@
 Represents a collection bound validator callback.
 
 ```typescript
-type CollectionItemValidatorCallback<TValidatable extends IValidatable, TItem> = (validatable: TValidatable, item: TItem, collection: readonly TItem[]) => string | undefined
+type CollectionItemValidatorCallback<TValidatable extends IReadOnlyValidatable, TItem> = (validatable: TValidatable, item: TItem, collection: readonly TItem[]) => string | undefined
 ```
 
 ### Template Parameters
-* **TValidatable**: the type of validatable objects to validate. Must implement [IValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IValidatable).
+* **TValidatable**: the type of validatable objects to validate. Must implement [IReadOnlyValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyValidatable).
 * **TItem**: the type of items the collection contains.
 
 ### Parameters
