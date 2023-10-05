@@ -1,4 +1,4 @@
-###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / IFormFieldViewModelConfig\<TValue\> class
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / IFormFieldViewModelConfig\<TValue, TFormField\> class
 
 Represents a base form field, in most scenarios this should be enough to cover all necessary form requirements.
 
