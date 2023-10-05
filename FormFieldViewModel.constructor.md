@@ -22,10 +22,10 @@ Initializes a new instance of the [FormFieldViewModel\<_TValue_\>](https://githu
 This is a [public](https://www.typescriptlang.org/docs/handbook/2/classes.html#public) constructor.
 
 ```typescript
-public constructor(name: string, initalValue: TValue)
+public constructor(name: string, initialValue: TValue)
 ```
 
 
 ### Parameters
 * **name**: [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String), the name of the field.
-* **initalValue**: _TValue_, the initial value of the field.
+* **initialValue**: _TValue_, the initial value of the field.
