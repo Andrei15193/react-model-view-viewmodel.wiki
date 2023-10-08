@@ -24,4 +24,6 @@ abstract class FormFieldCollectionViewModel<TFormFieldViewModel extends IFormFie
 
 * **[create\<TFormFieldViewModel, TFormFields\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.create)**: static, Initializes a new form with the given fields.
 * **[registerField](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.registerField)**: registers the provided field and returns it.
+* **[registerFields](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.registerFields)**: registers the provided fields.
 * **[unregisterField](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.unregisterField)**: unregisters the provided field.
+* **[unregisterFields](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel.unregisterFields)**: unregisters the provided fields.
