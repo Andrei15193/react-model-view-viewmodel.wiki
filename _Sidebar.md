@@ -1,6 +1,6 @@
 **[Motivation](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#motivation)**  
 **[Overview](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#overview)**  
-**[Guides and Tutorials](https://github.com/Andrei15193/react-model-view-viewmodel/discussions/categories/guides-and-tutorials?discussions_q=is%3Aopen+category%3A"Guides+and+Tutorials"+sort%3Adate_created)**
+**[Guides and Tutorials - Getting Started](https://github.com/Andrei15193/react-model-view-viewmodel/discussions/7)**
 
 **[API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api)**  
 **Events**  
