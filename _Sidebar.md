@@ -23,15 +23,15 @@
 
 **ViewModels**  
 [ViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModel)  
-[isViewModel\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/isViewModel)
+[isViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/isViewModel)
 
 **Forms**  
 [IFormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModel)  
 [IFormFieldViewModelConfig](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormFieldViewModelConfig)  
-[FormFieldViewModel\<TValue\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel)  
-[FormFieldCollectionViewModel\<TFormFieldViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel)  
-[FormFieldSet\<TFormFieldViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldSet)  
-[DynamicFormFieldCollectionViewModel\<TFormFieldViewModel, TFormFields\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DynamicFormFieldCollectionViewModel)
+[FormFieldViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldViewModel)  
+[FormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldCollectionViewModel)  
+[FormFieldSet](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormFieldSet)  
+[DynamicFormFieldCollectionViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/DynamicFormFieldCollectionViewModel)
 
 **Validation**  
 [IReadOnlyValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyValidatable)  
@@ -51,8 +51,8 @@
 [useEvent](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useEvent)  
 [ViewModelType](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelType)  
 [ViewModelFactory](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ViewModelFactory)  
-[useViewModel\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModel)  
-[useViewModelMemo\<TViewModel\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelMemo)  
+[useViewModel](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModel)  
+[useViewModelMemo](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useViewModelMemo)  
 [useObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useObservableCollection)  
 [useValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useValidators)  
 [useCollectionValidators](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/useCollectionValidators)  
