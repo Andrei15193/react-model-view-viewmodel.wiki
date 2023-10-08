@@ -1,6 +1,7 @@
 **[Motivation](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#motivation)**  
 **[Overview](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#overview)**  
-**[Guides and Tutorials - Getting Started](https://github.com/Andrei15193/react-model-view-viewmodel/discussions/7)**
+**[Guides and Tutorials - Getting Started](https://github.com/Andrei15193/react-model-view-viewmodel/discussions/7)**  
+**[Releases](https://github.com/Andrei15193/react-model-view-viewmodel/releases)**
 
 **[API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api)**  
 **Events**  
