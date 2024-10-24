@@ -1,0 +1,19 @@
+###### [API](https://github.com/Andrei15193/react-model-view-viewmodel/wiki#api) / [FormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormCollection) / reverse method
+
+This method overrides [ReadOnlyFormCollection.reverse](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ReadOnlyObservableCollection.reverse).
+
+Reverses the items in the collections and returns the observable collection..
+
+```ts
+public reverse(): this
+```
+
+Source reference: [`src/forms/FormCollection.ts:124`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/FormCollection.ts#L124).
+
+### Returns: [`this`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/this)
+
+The observable collection on which the operation is performed.
+
+### See also
+
+* [Array.reverse](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
