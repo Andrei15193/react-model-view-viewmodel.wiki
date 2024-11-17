@@ -11,7 +11,7 @@ class ObservableCollection<TItem>
     implements IObservableCollection<TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/ObservableCollection.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ObservableCollection.ts#L9).
+Source reference: [`src/collections/observableCollections/ObservableCollection.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ObservableCollection.ts#L9).
 
 ### Generic Parameters
 

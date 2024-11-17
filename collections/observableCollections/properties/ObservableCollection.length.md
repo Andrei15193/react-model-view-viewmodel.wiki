@@ -12,8 +12,8 @@ public set length(value: number)
 ```
 
 Source references:
-* [`src/collections/observableCollections/ObservableCollection.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ObservableCollection.ts#L22)
-* [`src/collections/observableCollections/ObservableCollection.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ObservableCollection.ts#L30)
+* [`src/collections/observableCollections/ObservableCollection.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ObservableCollection.ts#L22)
+* [`src/collections/observableCollections/ObservableCollection.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ObservableCollection.ts#L30)
 
 ### See also
 

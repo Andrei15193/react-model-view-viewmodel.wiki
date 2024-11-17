@@ -8,4 +8,4 @@ Property type: [IValidationTriggersSet](https://github.com/Andrei15193/react-mod
 public readonly triggers: IValidationTriggersSet
 ```
 
-Source reference: [`src/validation/objectValidator/ObjectValidator.ts:106`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/objectValidator/ObjectValidator.ts#L106).
+Source reference: [`src/validation/objectValidator/ObjectValidator.ts:106`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/objectValidator/ObjectValidator.ts#L106).

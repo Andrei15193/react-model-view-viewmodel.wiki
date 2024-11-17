@@ -8,7 +8,7 @@ function useObservableCollection<TObservableCollection extends undefined | null 
 ): TObservableCollection
 ```
 
-Source reference: [`src/hooks/UseObservableCollection.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/hooks/UseObservableCollection.ts#L11).
+Source reference: [`src/hooks/UseObservableCollection.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/hooks/UseObservableCollection.ts#L11).
 
 ### Generic Parameters
 

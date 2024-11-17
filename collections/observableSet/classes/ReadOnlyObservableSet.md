@@ -11,7 +11,7 @@ class ReadOnlyObservableSet<TItem>
     implements IReadOnlyObservableSet<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L13).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ReadOnlyObservableSet.ts#L13).
 
 ### Generic Parameters
 

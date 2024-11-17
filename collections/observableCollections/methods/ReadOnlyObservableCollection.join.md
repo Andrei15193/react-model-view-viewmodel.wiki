@@ -8,7 +8,7 @@ public join(
 ): string
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:218`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L218).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:218`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L218).
 
 ### Parameters
 

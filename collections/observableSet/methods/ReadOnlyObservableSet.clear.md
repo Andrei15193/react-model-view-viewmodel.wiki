@@ -6,7 +6,7 @@ Empties the set of all items.
 protected clear(): void
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:303`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L303).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:303`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ReadOnlyObservableSet.ts#L303).
 
 ### See also
 

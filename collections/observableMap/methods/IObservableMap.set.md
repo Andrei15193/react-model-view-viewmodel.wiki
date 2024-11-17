@@ -9,7 +9,7 @@ set(
 ): this
 ```
 
-Source reference: [`src/collections/observableMap/IObservableMap.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableMap/IObservableMap.ts#L16).
+Source reference: [`src/collections/observableMap/IObservableMap.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/IObservableMap.ts#L16).
 
 ### Parameters
 

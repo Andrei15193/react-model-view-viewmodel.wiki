@@ -15,7 +15,7 @@ type ResolvableSimpleDependency<T>
 | SimpleDependency<T>;
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:64`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/dependencies/IDependencyResolver.ts#L64).
+Source reference: [`src/dependencies/IDependencyResolver.ts:64`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyResolver.ts#L64).
 
 ### Generic Parameters
 

@@ -9,7 +9,7 @@ protected onShouldTriggerValidation(
 ): boolean
 ```
 
-Source reference: [`src/forms/FormField.ts:218`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/FormField.ts#L218).
+Source reference: [`src/forms/FormField.ts:218`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/FormField.ts#L218).
 
 ### Parameters
 

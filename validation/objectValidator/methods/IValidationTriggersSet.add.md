@@ -8,7 +8,7 @@ add<TKey = unknown, TItem = unknown>(
 ): this
 ```
 
-Source reference: [`src/validation/objectValidator/IObjectValidator.ts:45`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/objectValidator/IObjectValidator.ts#L45).
+Source reference: [`src/validation/objectValidator/IObjectValidator.ts:45`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/objectValidator/IObjectValidator.ts#L45).
 
 ### Generic Parameters
 

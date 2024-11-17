@@ -8,7 +8,7 @@ difference(
 ): Set<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/IReadOnlyObservableSet.ts:82`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableSet/IReadOnlyObservableSet.ts#L82).
+Source reference: [`src/collections/observableSet/IReadOnlyObservableSet.ts:82`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/IReadOnlyObservableSet.ts#L82).
 
 ### Parameters
 

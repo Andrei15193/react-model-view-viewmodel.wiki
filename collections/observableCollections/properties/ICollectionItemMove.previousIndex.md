@@ -8,4 +8,4 @@ Property type: [`number`](https://developer.mozilla.org/docs/Web/JavaScript/Refe
 readonly previousIndex: number
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:31`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ICollectionReorder.ts#L31).
+Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:31`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ICollectionReorder.ts#L31).

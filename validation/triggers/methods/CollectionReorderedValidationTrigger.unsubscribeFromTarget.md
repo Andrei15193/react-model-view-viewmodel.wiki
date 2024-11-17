@@ -8,4 +8,4 @@ Unsubscribes from collection reordering.
 protected unsubscribeFromTarget(): void
 ```
 
-Source reference: [`src/validation/triggers/CollectionReorderedValidationTrigger.ts:61`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/CollectionReorderedValidationTrigger.ts#L61).
+Source reference: [`src/validation/triggers/CollectionReorderedValidationTrigger.ts:61`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/CollectionReorderedValidationTrigger.ts#L61).

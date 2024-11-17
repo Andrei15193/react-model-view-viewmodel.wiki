@@ -13,7 +13,7 @@ add animations when it happens.
 interface INotifyCollectionReordered<TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/INotifyCollectionReordered.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/INotifyCollectionReordered.ts#L15).
+Source reference: [`src/collections/observableCollections/INotifyCollectionReordered.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/INotifyCollectionReordered.ts#L15).
 
 ### Generic Parameters
 
@@ -25,6 +25,7 @@ Source reference: [`src/collections/observableCollections/INotifyCollectionReord
 
 ### Implementations
 
+* [FormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormCollection)
 * [FormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormCollection)
 * [ObservableCollection\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ObservableCollection)
 * [ReadOnlyFormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ReadOnlyFormCollection)

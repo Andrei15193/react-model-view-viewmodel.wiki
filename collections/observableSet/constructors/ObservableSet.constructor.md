@@ -8,7 +8,7 @@ public constructor(
 )
 ```
 
-Source reference: [`src/collections/observableSet/ObservableSet.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableSet/ObservableSet.ts#L13).
+Source reference: [`src/collections/observableSet/ObservableSet.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ObservableSet.ts#L13).
 
 ### Parameters
 

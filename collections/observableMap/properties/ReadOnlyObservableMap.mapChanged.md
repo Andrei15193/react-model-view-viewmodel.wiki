@@ -8,4 +8,4 @@ Property type: [IMapChangedEvent](https://github.com/Andrei15193/react-model-vie
 public readonly mapChanged: IMapChangedEvent<ReadOnlyObservableMap<TKey, TItem>, TKey, TItem>
 ```
 
-Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:32`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableMap/ReadOnlyObservableMap.ts#L32).
+Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:32`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/ReadOnlyObservableMap.ts#L32).

@@ -8,7 +8,7 @@ public constructor(
 )
 ```
 
-Source reference: [`src/forms/FormField.ts:117`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/FormField.ts#L117).
+Source reference: [`src/forms/FormField.ts:117`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/FormField.ts#L117).
 
 ### Parameters
 

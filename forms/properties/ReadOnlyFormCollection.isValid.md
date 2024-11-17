@@ -8,4 +8,4 @@ Property type: [`boolean`](https://developer.mozilla.org/docs/Web/JavaScript/Ref
 public get isValid(): boolean
 ```
 
-Source reference: [`src/forms/ReadOnlyFormCollection.ts:73`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/ReadOnlyFormCollection.ts#L73).
+Source reference: [`src/forms/ReadOnlyFormCollection.ts:73`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/ReadOnlyFormCollection.ts#L73).

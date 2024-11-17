@@ -6,7 +6,7 @@ Represents a dependency resolver as an information expert responsible with initi
 interface IDependencyResolver
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/dependencies/IDependencyResolver.ts#L12).
+Source reference: [`src/dependencies/IDependencyResolver.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyResolver.ts#L12).
 
 ### Methods
 

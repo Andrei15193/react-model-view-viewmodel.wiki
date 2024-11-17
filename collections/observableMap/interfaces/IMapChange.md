@@ -6,7 +6,7 @@ Contains information about entries that are added or removed from a map.
 interface IMapChange<TKey, TItem>
 ```
 
-Source reference: [`src/collections/observableMap/IMapChange.ts:6`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableMap/IMapChange.ts#L6).
+Source reference: [`src/collections/observableMap/IMapChange.ts:6`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/IMapChange.ts#L6).
 
 ### Generic Parameters
 

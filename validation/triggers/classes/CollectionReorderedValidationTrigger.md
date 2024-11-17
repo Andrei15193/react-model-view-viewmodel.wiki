@@ -9,7 +9,7 @@ class CollectionReorderedValidationTrigger<TItem = unknown, TCollection extends 
     extends ValidationTrigger<TCollection>
 ```
 
-Source reference: [`src/validation/triggers/CollectionReorderedValidationTrigger.ts:28`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/CollectionReorderedValidationTrigger.ts#L28).
+Source reference: [`src/validation/triggers/CollectionReorderedValidationTrigger.ts:28`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/CollectionReorderedValidationTrigger.ts#L28).
 
 ### Generic Parameters
 

@@ -8,7 +8,7 @@ onRemove(
 ): void
 ```
 
-Source reference: [`src/validation/IValidator.ts:20`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/IValidator.ts#L20).
+Source reference: [`src/validation/IValidator.ts:20`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/IValidator.ts#L20).
 
 ### Parameters
 

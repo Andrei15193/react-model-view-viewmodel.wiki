@@ -6,7 +6,7 @@ Represents the collection item validation trigger configuration.
 interface ICollectionItemValidationTriggerConfig<TItem>
 ```
 
-Source reference: [`src/validation/triggers/CollectionItemValidationTrigger.ts:17`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/CollectionItemValidationTrigger.ts#L17).
+Source reference: [`src/validation/triggers/CollectionItemValidationTrigger.ts:17`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/CollectionItemValidationTrigger.ts#L17).
 
 ### Generic Parameters
 

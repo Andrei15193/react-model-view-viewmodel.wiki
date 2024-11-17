@@ -8,4 +8,4 @@ Property type: [ISetChangedEvent](https://github.com/Andrei15193/react-model-vie
 readonly setChanged: ISetChangedEvent<INotifySetChanged<TItem>, TItem>
 ```
 
-Source reference: [`src/collections/observableSet/INotifySetChanged.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableSet/INotifySetChanged.ts#L11).
+Source reference: [`src/collections/observableSet/INotifySetChanged.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/INotifySetChanged.ts#L11).

@@ -9,7 +9,7 @@ protected notifyPropertiesChanged(
 ): void
 ```
 
-Source reference: [`src/viewModels/ViewModel.ts:29`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/viewModels/ViewModel.ts#L29).
+Source reference: [`src/viewModels/ViewModel.ts:29`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/viewModels/ViewModel.ts#L29).
 
 ### Parameters
 

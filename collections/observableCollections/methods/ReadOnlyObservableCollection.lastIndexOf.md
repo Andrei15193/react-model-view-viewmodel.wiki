@@ -9,7 +9,7 @@ public lastIndexOf(
 ): number
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:269`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L269).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:269`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L269).
 
 ### Parameters
 

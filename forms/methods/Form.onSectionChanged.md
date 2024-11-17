@@ -9,7 +9,7 @@ protected onSectionChanged(
 ): void
 ```
 
-Source reference: [`src/forms/Form.ts:862`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/Form.ts#L862).
+Source reference: [`src/forms/Form.ts:862`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/Form.ts#L862).
 
 ### Parameters
 

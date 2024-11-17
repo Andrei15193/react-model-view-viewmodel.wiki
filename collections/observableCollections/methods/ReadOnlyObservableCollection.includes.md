@@ -9,7 +9,7 @@ public includes(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:622`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L622).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:622`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L622).
 
 ### Parameters
 

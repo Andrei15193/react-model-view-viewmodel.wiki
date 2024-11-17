@@ -6,4 +6,4 @@ Clears all setup callbacks and resets all existing form sections.
 clearItemSetups(): void
 ```
 
-Source reference: [`src/forms/IConfigurableFormCollection.ts:36`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/IConfigurableFormCollection.ts#L36).
+Source reference: [`src/forms/IConfigurableFormCollection.ts:36`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/IConfigurableFormCollection.ts#L36).

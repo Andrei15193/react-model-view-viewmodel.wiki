@@ -6,7 +6,7 @@ A core interface for objects that notify subscribers when their properties have 
 interface INotifyPropertiesChanged
 ```
 
-Source reference: [`src/viewModels/INotifyPropertiesChanged.ts:6`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/viewModels/INotifyPropertiesChanged.ts#L6).
+Source reference: [`src/viewModels/INotifyPropertiesChanged.ts:6`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/viewModels/INotifyPropertiesChanged.ts#L6).
 
 ### Properties
 
@@ -14,6 +14,7 @@ Source reference: [`src/viewModels/INotifyPropertiesChanged.ts:6`](https://githu
 
 ### Implementations
 
+* [FormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormCollection)
 * [FormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormCollection)
 * [ObservableCollection\<TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ObservableCollection)
 * [ObservableMap\<TKey, TItem\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ObservableMap)

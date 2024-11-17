@@ -13,7 +13,7 @@ public filter<TContext>(
 ): TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:378`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L378).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:378`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L378).
 
 ### Generic Parameters
 
@@ -46,7 +46,7 @@ public filter<TResult, TContext>(
 ): TResult[]
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:388`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L388).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:388`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L388).
 
 ### Generic Parameters
 

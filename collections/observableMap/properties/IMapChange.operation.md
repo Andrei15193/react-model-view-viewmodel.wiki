@@ -8,4 +8,4 @@ Property type: [MapChangeOperation](https://github.com/Andrei15193/react-model-v
 readonly operation: MapChangeOperation
 ```
 
-Source reference: [`src/collections/observableMap/IMapChange.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableMap/IMapChange.ts#L12).
+Source reference: [`src/collections/observableMap/IMapChange.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/IMapChange.ts#L12).

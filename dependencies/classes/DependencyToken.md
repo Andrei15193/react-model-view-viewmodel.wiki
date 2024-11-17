@@ -10,7 +10,7 @@ an implementation.
 class DependencyToken<T>
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:131`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/dependencies/IDependencyResolver.ts#L131).
+Source reference: [`src/dependencies/IDependencyResolver.ts:131`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyResolver.ts#L131).
 
 ### Generic Parameters
 

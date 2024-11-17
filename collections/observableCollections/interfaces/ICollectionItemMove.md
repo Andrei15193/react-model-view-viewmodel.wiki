@@ -6,7 +6,7 @@ Contains information about the change in the collection.
 interface ICollectionItemMove<TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:27`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ICollectionReorder.ts#L27).
+Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:27`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ICollectionReorder.ts#L27).
 
 ### Generic Parameters
 

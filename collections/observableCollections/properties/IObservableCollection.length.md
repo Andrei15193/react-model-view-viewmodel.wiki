@@ -8,7 +8,7 @@ Property type: [`number`](https://developer.mozilla.org/docs/Web/JavaScript/Refe
  length: number
 ```
 
-Source reference: [`src/collections/observableCollections/IObservableCollection.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/IObservableCollection.ts#L13).
+Source reference: [`src/collections/observableCollections/IObservableCollection.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IObservableCollection.ts#L13).
 
 ### See also
 

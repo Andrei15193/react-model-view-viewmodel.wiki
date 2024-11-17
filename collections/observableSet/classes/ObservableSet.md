@@ -11,7 +11,7 @@ class ObservableSet<TItem>
     implements IObservableSet<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/ObservableSet.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableSet/ObservableSet.ts#L8).
+Source reference: [`src/collections/observableSet/ObservableSet.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ObservableSet.ts#L8).
 
 ### Generic Parameters
 

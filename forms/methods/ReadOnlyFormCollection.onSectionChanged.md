@@ -9,7 +9,7 @@ protected onSectionChanged(
 ): void
 ```
 
-Source reference: [`src/forms/ReadOnlyFormCollection.ts:161`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/ReadOnlyFormCollection.ts#L161).
+Source reference: [`src/forms/ReadOnlyFormCollection.ts:161`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/ReadOnlyFormCollection.ts#L161).
 
 ### Parameters
 

@@ -6,7 +6,7 @@ Gets the currently configured dependency resolver.
 function useDependencyResolver(): IDependencyResolver
 ```
 
-Source reference: [`src/dependencies/DependencyResolverContext.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/dependencies/DependencyResolverContext.ts#L22).
+Source reference: [`src/dependencies/DependencyResolverContext.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/DependencyResolverContext.ts#L22).
 
 ### Returns: [IDependencyResolver](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IDependencyResolver)
 

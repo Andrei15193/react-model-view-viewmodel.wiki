@@ -11,7 +11,7 @@ public set(
 ): number
 ```
 
-Source reference: [`src/collections/observableCollections/ObservableCollection.ts:88`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ObservableCollection.ts#L88).
+Source reference: [`src/collections/observableCollections/ObservableCollection.ts:88`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ObservableCollection.ts#L88).
 
 ### Parameters
 

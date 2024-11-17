@@ -6,7 +6,7 @@ Represents the collection reordered validation trigger configuration.
 interface ICollectionReorderedValidationTriggerConfig<TItem = unknown, TCollection extends INotifyCollectionReordered<TItem> = INotifyCollectionReordered<TItem>>
 ```
 
-Source reference: [`src/validation/triggers/CollectionReorderedValidationTrigger.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/CollectionReorderedValidationTrigger.ts#L9).
+Source reference: [`src/validation/triggers/CollectionReorderedValidationTrigger.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/CollectionReorderedValidationTrigger.ts#L9).
 
 ### Generic Parameters
 

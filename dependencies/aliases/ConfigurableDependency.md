@@ -8,7 +8,7 @@ type ConfigurableDependency<T>
 | SimpleDependency<T>;
 ```
 
-Source reference: [`src/dependencies/IDependencyContainer.ts:17`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/dependencies/IDependencyContainer.ts#L17).
+Source reference: [`src/dependencies/IDependencyContainer.ts:17`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyContainer.ts#L17).
 
 ### Generic Parameters
 

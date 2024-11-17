@@ -6,7 +6,7 @@ Represents the configuration of a field, this can be extended for custom fields 
 interface IFormFieldConfig<TValue, TValidationError = string>
 ```
 
-Source reference: [`src/forms/FormField.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/FormField.ts#L9).
+Source reference: [`src/forms/FormField.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/FormField.ts#L9).
 
 ### Generic Parameters
 

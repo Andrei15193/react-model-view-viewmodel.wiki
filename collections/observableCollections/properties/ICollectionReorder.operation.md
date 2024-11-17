@@ -9,4 +9,4 @@ Property type: [CollectionReorderOperation](https://github.com/Andrei15193/react
 readonly operation: CollectionReorderOperation
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ICollectionReorder.ts#L10).
+Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ICollectionReorder.ts#L10).

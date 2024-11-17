@@ -6,7 +6,7 @@ Represents the map item validation trigger configuration.
 interface IMapItemValidationTriggerConfig<TKey, TItem>
 ```
 
-Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:18`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/MapItemValidationTrigger.ts#L18).
+Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:18`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/MapItemValidationTrigger.ts#L18).
 
 ### Generic Parameters
 

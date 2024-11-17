@@ -9,7 +9,7 @@ interface ICollectionChangedEvent<TSubject, TItem>
     extends IEvent<TSubject, ICollectionChange<TItem>>
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionChangedEvent.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ICollectionChangedEvent.ts#L9).
+Source reference: [`src/collections/observableCollections/ICollectionChangedEvent.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ICollectionChangedEvent.ts#L9).
 
 ### Generic Parameters
 

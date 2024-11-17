@@ -8,4 +8,4 @@ Property type: [CollectionChangeOperation](https://github.com/Andrei15193/react-
 readonly operation: CollectionChangeOperation
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionChange.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ICollectionChange.ts#L13).
+Source reference: [`src/collections/observableCollections/ICollectionChange.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ICollectionChange.ts#L13).

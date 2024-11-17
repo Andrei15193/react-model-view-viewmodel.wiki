@@ -11,7 +11,7 @@ public set(
 ): this
 ```
 
-Source reference: [`src/collections/observableMap/ObservableMap.ts:25`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableMap/ObservableMap.ts#L25).
+Source reference: [`src/collections/observableMap/ObservableMap.ts:25`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/ObservableMap.ts#L25).
 
 ### Parameters
 

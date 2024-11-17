@@ -9,7 +9,7 @@ interface IValidationTriggersSet
     extends IObservableSet<WellKnownValidationTrigger | ValidationTrigger>
 ```
 
-Source reference: [`src/validation/objectValidator/IObjectValidator.ts:39`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/objectValidator/IObjectValidator.ts#L39).
+Source reference: [`src/validation/objectValidator/IObjectValidator.ts:39`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/objectValidator/IObjectValidator.ts#L39).
 
 ### Properties
 

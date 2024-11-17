@@ -9,7 +9,7 @@ class CollectionChangedValidationTrigger<TItem = unknown, TCollection extends IN
     extends ValidationTrigger<TCollection>
 ```
 
-Source reference: [`src/validation/triggers/CollectionChangedValidationTrigger.ts:28`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/CollectionChangedValidationTrigger.ts#L28).
+Source reference: [`src/validation/triggers/CollectionChangedValidationTrigger.ts:28`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/CollectionChangedValidationTrigger.ts#L28).
 
 ### Generic Parameters
 

@@ -8,7 +8,7 @@ Property type: [IObjectValidator](https://github.com/Andrei15193/react-model-vie
 readonly validation: IObjectValidator<ReadOnlyFormCollection<TForm, TValidationError>, TValidationError>
 ```
 
-Source reference: [`src/forms/ReadOnlyFormCollection.ts:66`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/ReadOnlyFormCollection.ts#L66).
+Source reference: [`src/forms/ReadOnlyFormCollection.ts:66`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/ReadOnlyFormCollection.ts#L66).
 
 ### See also
 

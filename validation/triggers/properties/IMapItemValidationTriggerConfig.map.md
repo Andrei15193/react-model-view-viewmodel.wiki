@@ -8,4 +8,4 @@ Property type: [INotifyMapChanged](https://github.com/Andrei15193/react-model-vi
 readonly map: INotifyMapChanged<TKey, TItem> | Iterable<[TKey, TItem], any, any>
 ```
 
-Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/MapItemValidationTrigger.ts#L22).
+Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/MapItemValidationTrigger.ts#L22).

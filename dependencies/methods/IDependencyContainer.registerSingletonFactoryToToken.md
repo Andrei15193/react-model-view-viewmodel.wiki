@@ -9,7 +9,7 @@ registerSingletonFactoryToToken<T>(
 ): IDependencyContainer
 ```
 
-Source reference: [`src/dependencies/IDependencyContainer.ts:115`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/dependencies/IDependencyContainer.ts#L115).
+Source reference: [`src/dependencies/IDependencyContainer.ts:115`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyContainer.ts#L115).
 
 ### Generic Parameters
 

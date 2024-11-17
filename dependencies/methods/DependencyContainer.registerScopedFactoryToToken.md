@@ -9,7 +9,7 @@ public registerScopedFactoryToToken<T>(
 ): DependencyContainer
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:139`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/dependencies/DependencyContainer.ts#L139).
+Source reference: [`src/dependencies/DependencyContainer.ts:139`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/DependencyContainer.ts#L139).
 
 ### Generic Parameters
 

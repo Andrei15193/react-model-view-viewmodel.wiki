@@ -11,7 +11,7 @@ class ReadOnlyObservableMap<TKey, TItem>
     implements IReadOnlyObservableMap<TKey, TItem>
 ```
 
-Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableMap/ReadOnlyObservableMap.ts#L12).
+Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/ReadOnlyObservableMap.ts#L12).
 
 ### Generic Parameters
 

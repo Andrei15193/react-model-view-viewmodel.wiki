@@ -9,7 +9,7 @@ interface IPropertiesChangedEventHandler<T>
     extends IEventHandler<T, readonly (keyof T)[]>
 ```
 
-Source reference: [`src/viewModels/IPropertiesChangedEventHandler.ts:7`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/viewModels/IPropertiesChangedEventHandler.ts#L7).
+Source reference: [`src/viewModels/IPropertiesChangedEventHandler.ts:7`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/viewModels/IPropertiesChangedEventHandler.ts#L7).
 
 ### Generic Parameters
 

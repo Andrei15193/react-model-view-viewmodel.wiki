@@ -7,7 +7,7 @@ type FormSetupCallback<TSection extends Form<TValidationError>, TValidationError
   = (section: TSection) => void;
 ```
 
-Source reference: [`src/forms/IConfigurableFormCollection.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/IConfigurableFormCollection.ts#L9).
+Source reference: [`src/forms/IConfigurableFormCollection.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/IConfigurableFormCollection.ts#L9).
 
 ### Generic Parameters
 

@@ -8,4 +8,4 @@ Property type: [IEvent](https://github.com/Andrei15193/react-model-view-viewmode
 public readonly validationTriggered: IEvent<ValidationTrigger<TTrigger>, void>
 ```
 
-Source reference: [`src/validation/triggers/ValidationTrigger.ts:79`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/ValidationTrigger.ts#L79).
+Source reference: [`src/validation/triggers/ValidationTrigger.ts:79`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/ValidationTrigger.ts#L79).

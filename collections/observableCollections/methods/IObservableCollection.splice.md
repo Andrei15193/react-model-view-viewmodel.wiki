@@ -10,7 +10,7 @@ splice(
 ): TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/IObservableCollection.ts:69`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/IObservableCollection.ts#L69).
+Source reference: [`src/collections/observableCollections/IObservableCollection.ts:69`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IObservableCollection.ts#L69).
 
 ### Parameters
 

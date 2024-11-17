@@ -10,5 +10,5 @@ public set error(value: undefined | null | false | TValidationError)
 ```
 
 Source references:
-* [`src/validation/Validatable.ts:35`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/Validatable.ts#L35)
-* [`src/validation/Validatable.ts:42`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/Validatable.ts#L42)
+* [`src/validation/Validatable.ts:35`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/Validatable.ts#L35)
+* [`src/validation/Validatable.ts:42`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/Validatable.ts#L42)

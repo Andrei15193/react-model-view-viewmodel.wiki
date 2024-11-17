@@ -8,7 +8,7 @@ function isViewModel<TViewModel extends INotifyPropertiesChanged = INotifyProper
 ): maybeViewModel is TViewModel
 ```
 
-Source reference: [`src/viewModels/isViewModel.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/viewModels/isViewModel.ts#L10).
+Source reference: [`src/viewModels/isViewModel.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/viewModels/isViewModel.ts#L10).
 
 ### Generic Parameters
 

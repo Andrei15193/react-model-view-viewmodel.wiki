@@ -10,7 +10,7 @@ public push(
 ): number
 ```
 
-Source reference: [`src/forms/FormCollection.ts:45`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/FormCollection.ts#L45).
+Source reference: [`src/forms/FormCollection.ts:45`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/FormCollection.ts#L45).
 
 ### Parameters
 

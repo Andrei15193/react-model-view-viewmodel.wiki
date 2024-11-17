@@ -10,6 +10,6 @@ should not be the case.
 public validate(): null | TValidationError
 ```
 
-Source reference: [`src/validation/objectValidator/ObjectValidator.ts:134`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/objectValidator/ObjectValidator.ts#L134).
+Source reference: [`src/validation/objectValidator/ObjectValidator.ts:134`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/objectValidator/ObjectValidator.ts#L134).
 
 ### Returns: [`null`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/null) | _TValidationError_

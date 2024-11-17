@@ -9,7 +9,7 @@ class EventDispatcher<TSubject, TEventArgs = void>
     implements IEvent<TSubject, TEventArgs>
 ```
 
-Source reference: [`src/events/EventDispatcher.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/events/EventDispatcher.ts#L9).
+Source reference: [`src/events/EventDispatcher.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/events/EventDispatcher.ts#L9).
 
 ### Generic Parameters
 

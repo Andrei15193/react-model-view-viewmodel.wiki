@@ -8,7 +8,7 @@ get(
 ): TItem
 ```
 
-Source reference: [`src/collections/observableCollections/IObservableCollection.ts:51`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/IObservableCollection.ts#L51).
+Source reference: [`src/collections/observableCollections/IObservableCollection.ts:51`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IObservableCollection.ts#L51).
 
 ### Parameters
 

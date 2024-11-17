@@ -8,5 +8,5 @@ public set name(value: string)
 ```
 
 Source references:
-* [`src/forms/FormField.ts:146`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/FormField.ts#L146)
-* [`src/forms/FormField.ts:153`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/forms/FormField.ts#L153)
+* [`src/forms/FormField.ts:146`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/FormField.ts#L146)
+* [`src/forms/FormField.ts:153`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/FormField.ts#L153)

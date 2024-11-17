@@ -8,4 +8,4 @@ Subscribes to collection reordering.
 protected subscribeToTarget(): void
 ```
 
-Source reference: [`src/validation/triggers/CollectionReorderedValidationTrigger.ts:54`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/CollectionReorderedValidationTrigger.ts#L54).
+Source reference: [`src/validation/triggers/CollectionReorderedValidationTrigger.ts:54`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/CollectionReorderedValidationTrigger.ts#L54).

@@ -8,4 +8,4 @@ Property type: [`boolean`](https://developer.mozilla.org/docs/Web/JavaScript/Ref
 readonly isValid: boolean
 ```
 
-Source reference: [`src/validation/IReadOnlyValidatable.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/IReadOnlyValidatable.ts#L9).
+Source reference: [`src/validation/IReadOnlyValidatable.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/IReadOnlyValidatable.ts#L9).

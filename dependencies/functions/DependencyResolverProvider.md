@@ -8,7 +8,7 @@ function DependencyResolverProvider(
 ): JSX.Element
 ```
 
-Source reference: [`src/dependencies/DependencyResolverContext.ts:47`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/dependencies/DependencyResolverContext.ts#L47).
+Source reference: [`src/dependencies/DependencyResolverContext.ts:47`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/DependencyResolverContext.ts#L47).
 
 ### Parameters
 

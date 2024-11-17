@@ -13,7 +13,7 @@ public findLast<TContext>(
 ): undefined | TItem
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:526`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L526).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:526`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L526).
 
 ### Generic Parameters
 
@@ -46,7 +46,7 @@ public findLast<TResult, TContext>(
 ): undefined | TResult
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:536`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L536).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:536`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L536).
 
 ### Generic Parameters
 

@@ -7,7 +7,7 @@ type ValidationTriggerSelector<T>
   = (object: T) => ValidationTriggerSet;
 ```
 
-Source reference: [`src/validation/triggers/ValidationTriggerSelector.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/ValidationTriggerSelector.ts#L12).
+Source reference: [`src/validation/triggers/ValidationTriggerSelector.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/ValidationTriggerSelector.ts#L12).
 
 ### Generic Parameters
 

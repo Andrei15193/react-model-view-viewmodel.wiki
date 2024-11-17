@@ -8,7 +8,7 @@ function resolveAllValidationTriggers(
 ): readonly ValidationTrigger[]
 ```
 
-Source reference: [`src/validation/triggers/resolveAllValidationTriggers.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/resolveAllValidationTriggers.ts#L10).
+Source reference: [`src/validation/triggers/resolveAllValidationTriggers.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/resolveAllValidationTriggers.ts#L10).
 
 ### Parameters
 

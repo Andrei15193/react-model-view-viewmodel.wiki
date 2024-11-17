@@ -9,7 +9,7 @@ shouldTriggerValidation(
 ): boolean
 ```
 
-Source reference: [`src/validation/triggers/MapChangedValidationTrigger.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0-rc.1/src/validation/triggers/MapChangedValidationTrigger.ts#L21).
+Source reference: [`src/validation/triggers/MapChangedValidationTrigger.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/MapChangedValidationTrigger.ts#L21).
 
 ### Parameters
 
