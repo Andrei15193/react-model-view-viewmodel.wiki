@@ -6,7 +6,7 @@ Represents the set changed validation trigger configuration.
 interface ISetChangedValidationTriggerConfig<TItem = unknown, TSet extends INotifySetChanged<TItem> = INotifySetChanged<TItem>>
 ```
 
-Source reference: [`src/validation/triggers/SetChangedValidationTrigger.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/SetChangedValidationTrigger.ts#L9).
+Source reference: [`src/validation/triggers/SetChangedValidationTrigger.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/SetChangedValidationTrigger.ts#L9).
 
 ### Generic Parameters
 

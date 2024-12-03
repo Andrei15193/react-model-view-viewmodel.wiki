@@ -8,7 +8,7 @@ function isEvent<TEvent extends IEvent<any, any> = IEvent<any, any>>(
 ): maybeEvent is TEvent
 ```
 
-Source reference: [`src/events/isEvent.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/events/isEvent.ts#L9).
+Source reference: [`src/events/isEvent.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/events/isEvent.ts#L9).
 
 ### Generic Parameters
 

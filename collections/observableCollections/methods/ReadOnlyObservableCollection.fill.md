@@ -10,7 +10,7 @@ protected fill(
 ): this
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:1133`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L1133).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:1133`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L1133).
 
 ### Parameters
 

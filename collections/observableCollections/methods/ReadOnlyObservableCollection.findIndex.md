@@ -9,7 +9,7 @@ public findIndex<TContext = void>(
 ): number
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:568`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L568).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:568`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L568).
 
 ### Generic Parameters
 

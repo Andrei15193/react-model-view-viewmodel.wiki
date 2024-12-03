@@ -8,7 +8,7 @@ public union(
 ): Set<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:189`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ReadOnlyObservableSet.ts#L189).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:189`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L189).
 
 ### Parameters
 

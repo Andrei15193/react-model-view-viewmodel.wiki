@@ -9,7 +9,7 @@ shouldTriggerValidation(
 ): boolean
 ```
 
-Source reference: [`src/validation/triggers/SetChangedValidationTrigger.ts:20`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/SetChangedValidationTrigger.ts#L20).
+Source reference: [`src/validation/triggers/SetChangedValidationTrigger.ts:20`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/SetChangedValidationTrigger.ts#L20).
 
 ### Parameters
 

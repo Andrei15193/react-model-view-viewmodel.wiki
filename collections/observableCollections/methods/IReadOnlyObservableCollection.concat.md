@@ -8,7 +8,7 @@ concat(
 ): TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:173`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L173).
+Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:173`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L173).
 
 ### Parameters
 

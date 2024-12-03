@@ -6,7 +6,7 @@ Represents the view model validation trigger configuration.
 interface IViewModelChangedValidationTriggerConfig<TViewModel extends INotifyPropertiesChanged = INotifyPropertiesChanged>
 ```
 
-Source reference: [`src/validation/triggers/ViewModelChangedValidationTrigger.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/ViewModelChangedValidationTrigger.ts#L8).
+Source reference: [`src/validation/triggers/ViewModelChangedValidationTrigger.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/ViewModelChangedValidationTrigger.ts#L8).
 
 ### Generic Parameters
 

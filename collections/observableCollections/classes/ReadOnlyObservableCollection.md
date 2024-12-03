@@ -12,7 +12,7 @@ class ReadOnlyObservableCollection<TItem>
     implements IReadOnlyObservableCollection<TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L16).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L16).
 
 ### Generic Parameters
 

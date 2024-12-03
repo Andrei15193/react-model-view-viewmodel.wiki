@@ -8,4 +8,4 @@ Property type: [`readonly`](https://www.typescriptlang.org/docs/handbook/typescr
 readonly addedEntries: readonly (readonly [TKey, TItem])[]
 ```
 
-Source reference: [`src/collections/observableMap/IMapChange.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/IMapChange.ts#L8).
+Source reference: [`src/collections/observableMap/IMapChange.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/IMapChange.ts#L8).

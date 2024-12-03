@@ -8,7 +8,7 @@ Reverses the items in the collections and returns the observable collection..
 public reverse(): this
 ```
 
-Source reference: [`src/collections/observableCollections/ObservableCollection.ts:119`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ObservableCollection.ts#L119).
+Source reference: [`src/collections/observableCollections/ObservableCollection.ts:119`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ObservableCollection.ts#L119).
 
 ### Returns: [`this`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/this)
 

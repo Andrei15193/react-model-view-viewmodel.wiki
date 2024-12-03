@@ -8,4 +8,4 @@ Property type: [IReadOnlyObservableCollection](https://github.com/Andrei15193/re
 public readonly fields: IReadOnlyObservableCollection<FormField<unknown, TValidationError>>
 ```
 
-Source reference: [`src/forms/Form.ts:618`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/Form.ts#L618).
+Source reference: [`src/forms/Form.ts:618`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/Form.ts#L618).

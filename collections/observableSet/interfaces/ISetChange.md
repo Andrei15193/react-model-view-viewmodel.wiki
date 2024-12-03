@@ -6,7 +6,7 @@ Contains information about items that are added or removed from a set.
 interface ISetChange<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/ISetChange.ts:5`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ISetChange.ts#L5).
+Source reference: [`src/collections/observableSet/ISetChange.ts:5`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ISetChange.ts#L5).
 
 ### Generic Parameters
 

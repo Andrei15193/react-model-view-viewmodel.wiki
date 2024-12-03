@@ -8,7 +8,7 @@ type ViewModelType<TViewModel extends INotifyPropertiesChanged, TConstructorArgs
 };
 ```
 
-Source reference: [`src/hooks/UseViewModel.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/hooks/UseViewModel.ts#L12).
+Source reference: [`src/hooks/UseViewModel.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/hooks/UseViewModel.ts#L12).
 
 ### Generic Parameters
 

@@ -6,4 +6,4 @@ Property type: _TValidatable_.
 readonly target: TValidatable
 ```
 
-Source reference: [`src/validation/objectValidator/ObjectValidator.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/objectValidator/ObjectValidator.ts#L16).
+Source reference: [`src/validation/objectValidator/ObjectValidator.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/ObjectValidator.ts#L16).

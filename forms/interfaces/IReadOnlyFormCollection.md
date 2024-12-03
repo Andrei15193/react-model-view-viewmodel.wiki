@@ -11,7 +11,7 @@ interface IReadOnlyFormCollection<TForm extends Form<TValidationError>, TValidat
     extends IValidatable<TValidationError>, IReadOnlyObservableCollection<TForm>, IConfigurableFormCollection<TForm, TValidationError>
 ```
 
-Source reference: [`src/forms/IReadOnlyFormCollection.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/IReadOnlyFormCollection.ts#L14).
+Source reference: [`src/forms/IReadOnlyFormCollection.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/IReadOnlyFormCollection.ts#L14).
 
 ### Generic Parameters
 

@@ -13,7 +13,7 @@ class MapItemValidationTrigger<TKey, TItem>
     extends ValidationTrigger<INotifyMapChanged<TKey, TItem> | Iterable<[TKey, TItem]>>
 ```
 
-Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:45`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/MapItemValidationTrigger.ts#L45).
+Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:45`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/MapItemValidationTrigger.ts#L45).
 
 ### Generic Parameters
 

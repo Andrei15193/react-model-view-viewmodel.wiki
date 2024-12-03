@@ -16,4 +16,4 @@ type CollectionChangeOperation
 | "copyWithin";
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionChange.ts:19`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ICollectionChange.ts#L19).
+Source reference: [`src/collections/observableCollections/ICollectionChange.ts:19`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ICollectionChange.ts#L19).

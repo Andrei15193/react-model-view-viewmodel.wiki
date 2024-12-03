@@ -8,4 +8,4 @@ Property type: _TMap_.
 readonly map: TMap
 ```
 
-Source reference: [`src/validation/triggers/MapChangedValidationTrigger.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/MapChangedValidationTrigger.ts#L14).
+Source reference: [`src/validation/triggers/MapChangedValidationTrigger.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/MapChangedValidationTrigger.ts#L14).

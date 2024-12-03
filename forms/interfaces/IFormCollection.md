@@ -3,14 +3,14 @@
 Represents a configurable observable collection of forms. Callbacks can be configured for setting up individual
 form sections for cases where validation and other aspects are based on the state of an entity or the form itself.
 
-Extends [IValidatable](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IValidatable)\<_TValidationError_\>, [IObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IObservableCollection)\<_TForm_\>, [IConfigurableFormCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IConfigurableFormCollection)\<_TForm_, _TValidationError_\>, [IReadOnlyFormCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyFormCollection)\<_TForm_, _TValidationError_\>.
+Extends [IObservableCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IObservableCollection)\<_TForm_\>, [IReadOnlyFormCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyFormCollection)\<_TForm_, _TValidationError_\>.
 
 ```ts
 interface IFormCollection<TForm extends Form<TValidationError>, TValidationError = string>
-    extends IValidatable<TValidationError>, IObservableCollection<TForm>, IConfigurableFormCollection<TForm, TValidationError>, IReadOnlyFormCollection<TForm, TValidationError>
+    extends IObservableCollection<TForm>, IReadOnlyFormCollection<TForm, TValidationError>
 ```
 
-Source reference: [`src/forms/IFormCollection.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/IFormCollection.ts#L14).
+Source reference: [`src/forms/IFormCollection.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/IFormCollection.ts#L12).
 
 ### Generic Parameters
 
@@ -32,10 +32,6 @@ Source reference: [`src/forms/IFormCollection.ts:14`](https://github.com/Andrei1
 * `inherited` `readonly` **[isValid](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyFormCollection.isValid)** - A flag indicating whether the object is valid.
 * `inherited` `readonly` **[propertiesChanged](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyFormCollection.propertiesChanged)** - An event that is raised when one or more properties may have changed.
 * `inherited` `readonly` **[validation](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyFormCollection.validation)** - Gets the validation configuration for the form. Fields have their own individual validation config as well.
-
-### Methods
-
-* **[reset](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IFormCollection.reset)** - Resets the sections collection and all contained items.
 
 ### Implementations
 

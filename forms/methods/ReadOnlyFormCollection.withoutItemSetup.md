@@ -9,7 +9,7 @@ public withoutItemSetup(
 ): this
 ```
 
-Source reference: [`src/forms/ReadOnlyFormCollection.ts:126`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/ReadOnlyFormCollection.ts#L126).
+Source reference: [`src/forms/ReadOnlyFormCollection.ts:126`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/ReadOnlyFormCollection.ts#L126).
 
 ### Parameters
 

@@ -11,7 +11,7 @@ class Validatable<TValidationError = string>
     implements IValidatable<TValidationError>
 ```
 
-Source reference: [`src/validation/Validatable.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/Validatable.ts#L8).
+Source reference: [`src/validation/Validatable.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/Validatable.ts#L8).
 
 ### Generic Parameters
 

@@ -6,7 +6,7 @@ Contains information about reordering items in a collection.
 interface ICollectionReorder<TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:5`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ICollectionReorder.ts#L5).
+Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:5`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ICollectionReorder.ts#L5).
 
 ### Generic Parameters
 

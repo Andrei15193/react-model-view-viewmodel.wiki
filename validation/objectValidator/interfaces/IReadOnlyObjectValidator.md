@@ -6,7 +6,7 @@ Represents a read-only object validator.
 interface IReadOnlyObjectValidator<TValidatable extends IReadOnlyValidatable<TValidationError> | INotifyPropertiesChanged, TValidationError = string>
 ```
 
-Source reference: [`src/validation/objectValidator/IReadOnlyObjectValidator.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/objectValidator/IReadOnlyObjectValidator.ts#L12).
+Source reference: [`src/validation/objectValidator/IReadOnlyObjectValidator.ts:12`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/IReadOnlyObjectValidator.ts#L12).
 
 ### Generic Parameters
 

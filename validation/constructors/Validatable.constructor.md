@@ -6,4 +6,4 @@ Initializes a new instance of the [`Validatable<TValidationError>`](https://gith
 public constructor()
 ```
 
-Source reference: [`src/validation/Validatable.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/Validatable.ts#L14).
+Source reference: [`src/validation/Validatable.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/Validatable.ts#L14).

@@ -8,7 +8,7 @@ Property type: [`number`](https://developer.mozilla.org/docs/Web/JavaScript/Refe
 readonly size: number
 ```
 
-Source reference: [`src/collections/observableSet/IReadOnlyObservableSet.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/IReadOnlyObservableSet.ts#L14).
+Source reference: [`src/collections/observableSet/IReadOnlyObservableSet.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/IReadOnlyObservableSet.ts#L14).
 
 ### See also
 

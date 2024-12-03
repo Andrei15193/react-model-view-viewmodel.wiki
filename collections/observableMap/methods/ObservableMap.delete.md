@@ -10,7 +10,7 @@ public delete(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableMap/ObservableMap.ts:35`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/ObservableMap.ts#L35).
+Source reference: [`src/collections/observableMap/ObservableMap.ts:35`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/ObservableMap.ts#L35).
 
 ### Parameters
 

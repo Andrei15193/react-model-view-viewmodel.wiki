@@ -6,7 +6,7 @@ Returns a JavaScript [Array](https://developer.mozilla.org/docs/Web/JavaScript/R
 toReversed(): TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:288`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L288).
+Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:288`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L288).
 
 ### Returns: _TItem_[]
 

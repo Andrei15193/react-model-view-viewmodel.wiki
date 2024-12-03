@@ -11,7 +11,7 @@ abstract class ViewModel
     implements INotifyPropertiesChanged
 ```
 
-Source reference: [`src/viewModels/ViewModel.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/viewModels/ViewModel.ts#L8).
+Source reference: [`src/viewModels/ViewModel.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/viewModels/ViewModel.ts#L8).
 
 ### Constructors
 

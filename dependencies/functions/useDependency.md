@@ -12,7 +12,7 @@ function useDependency<T>(
 ): T
 ```
 
-Source reference: [`src/dependencies/UseDependency.ts:26`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/UseDependency.ts#L26).
+Source reference: [`src/dependencies/UseDependency.ts:26`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/UseDependency.ts#L26).
 
 ### Generic Parameters
 
@@ -48,7 +48,7 @@ function useDependency<T, TAdditional extends readonly any[]>(
 ): T
 ```
 
-Source reference: [`src/dependencies/UseDependency.ts:47`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/UseDependency.ts#L47).
+Source reference: [`src/dependencies/UseDependency.ts:47`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/UseDependency.ts#L47).
 
 ### Generic Parameters
 

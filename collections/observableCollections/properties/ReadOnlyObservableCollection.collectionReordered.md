@@ -8,4 +8,4 @@ Property type: [ICollectionReorderedEvent](https://github.com/Andrei15193/react-
 public readonly collectionReordered: ICollectionReorderedEvent<ReadOnlyObservableCollection<TItem>, TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:52`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L52).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:52`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L52).

@@ -8,4 +8,4 @@ Subscribes to map changes.
 protected subscribeToTarget(): void
 ```
 
-Source reference: [`src/validation/triggers/MapChangedValidationTrigger.ts:56`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/MapChangedValidationTrigger.ts#L56).
+Source reference: [`src/validation/triggers/MapChangedValidationTrigger.ts:56`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/MapChangedValidationTrigger.ts#L56).

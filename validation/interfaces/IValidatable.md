@@ -9,7 +9,7 @@ interface IValidatable<TValidationError = string>
     extends IReadOnlyValidatable<TValidationError>
 ```
 
-Source reference: [`src/validation/IValidatable.ts:7`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/IValidatable.ts#L7).
+Source reference: [`src/validation/IValidatable.ts:7`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/IValidatable.ts#L7).
 
 ### Generic Parameters
 
@@ -25,7 +25,6 @@ Source reference: [`src/validation/IValidatable.ts:7`](https://github.com/Andrei
 
 ### Implementations
 
-* [FormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormCollection)
 * [FormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/FormCollection)
 * [ReadOnlyFormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ReadOnlyFormCollection)
 * [ReadOnlyFormCollection\<TForm, TValidationError\>](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ReadOnlyFormCollection)

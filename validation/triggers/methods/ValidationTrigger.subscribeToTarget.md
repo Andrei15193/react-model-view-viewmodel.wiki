@@ -6,4 +6,4 @@ A plug-in method that handles the actual event subscription to the [`ValidationT
 protected abstract subscribeToTarget(): void
 ```
 
-Source reference: [`src/validation/triggers/ValidationTrigger.ts:84`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/ValidationTrigger.ts#L84).
+Source reference: [`src/validation/triggers/ValidationTrigger.ts:84`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/ValidationTrigger.ts#L84).

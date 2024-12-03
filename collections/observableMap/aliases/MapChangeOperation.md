@@ -9,4 +9,4 @@ type MapChangeOperation
 | "clear";
 ```
 
-Source reference: [`src/collections/observableMap/IMapChange.ts:18`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/IMapChange.ts#L18).
+Source reference: [`src/collections/observableMap/IMapChange.ts:18`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/IMapChange.ts#L18).

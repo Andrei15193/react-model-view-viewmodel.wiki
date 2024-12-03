@@ -7,7 +7,7 @@ type DependencyFactoryCallback<T>
   = (dependecyResolver: IDependencyResolver) => T;
 ```
 
-Source reference: [`src/dependencies/IDependencyContainer.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyContainer.ts#L30).
+Source reference: [`src/dependencies/IDependencyContainer.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/IDependencyContainer.ts#L30).
 
 ### Generic Parameters
 

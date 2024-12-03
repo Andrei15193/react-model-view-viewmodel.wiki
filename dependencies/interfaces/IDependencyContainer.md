@@ -6,7 +6,7 @@ Represents a dependency container for configuring and later on resolving depende
 interface IDependencyContainer
 ```
 
-Source reference: [`src/dependencies/IDependencyContainer.ts:75`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyContainer.ts#L75).
+Source reference: [`src/dependencies/IDependencyContainer.ts:75`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/IDependencyContainer.ts#L75).
 
 ### Description
 

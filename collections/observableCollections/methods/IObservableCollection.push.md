@@ -8,7 +8,7 @@ push(
 ): number
 ```
 
-Source reference: [`src/collections/observableCollections/IObservableCollection.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IObservableCollection.ts#L21).
+Source reference: [`src/collections/observableCollections/IObservableCollection.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IObservableCollection.ts#L21).
 
 ### Parameters
 

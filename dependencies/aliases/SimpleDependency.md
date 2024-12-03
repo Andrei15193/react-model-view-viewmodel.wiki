@@ -8,7 +8,7 @@ type SimpleDependency<T> = {
 };
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:93`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyResolver.ts#L93).
+Source reference: [`src/dependencies/IDependencyResolver.ts:93`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/IDependencyResolver.ts#L93).
 
 ### Generic Parameters
 

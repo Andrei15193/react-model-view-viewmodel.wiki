@@ -8,7 +8,7 @@ validate(
 ): undefined | null | TValidationError
 ```
 
-Source reference: [`src/validation/IValidator.ts:27`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/IValidator.ts#L27).
+Source reference: [`src/validation/IValidator.ts:27`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/IValidator.ts#L27).
 
 ### Parameters
 

@@ -9,7 +9,7 @@ interface IReadOnlyObservableCollection<TItem>
     extends Iterable<TItem>, ArrayLike<TItem>, INotifyPropertiesChanged, INotifyCollectionChanged<TItem>, INotifyCollectionReordered<TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L11).
+Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L11).
 
 ### Generic Parameters
 

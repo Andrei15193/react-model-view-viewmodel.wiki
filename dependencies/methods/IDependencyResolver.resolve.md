@@ -12,7 +12,7 @@ resolve<T>(
 ): T
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyResolver.ts#L30).
+Source reference: [`src/dependencies/IDependencyResolver.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/IDependencyResolver.ts#L30).
 
 ### Generic Parameters
 
@@ -39,7 +39,7 @@ resolve<T, TAdditional extends readonly any[]>(
 ): T
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:43`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyResolver.ts#L43).
+Source reference: [`src/dependencies/IDependencyResolver.ts:43`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/IDependencyResolver.ts#L43).
 
 ### Generic Parameters
 

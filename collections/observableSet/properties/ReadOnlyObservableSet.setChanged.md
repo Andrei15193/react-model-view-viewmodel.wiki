@@ -8,4 +8,4 @@ Property type: [ISetChangedEvent](https://github.com/Andrei15193/react-model-vie
 public readonly setChanged: ISetChangedEvent<ReadOnlyObservableSet<TItem>, TItem>
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:33`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ReadOnlyObservableSet.ts#L33).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:33`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L33).

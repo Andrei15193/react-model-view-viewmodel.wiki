@@ -9,7 +9,7 @@ public registerTransientFactoryToToken<T>(
 ): DependencyContainer
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:178`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/DependencyContainer.ts#L178).
+Source reference: [`src/dependencies/DependencyContainer.ts:178`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyContainer.ts#L178).
 
 ### Generic Parameters
 

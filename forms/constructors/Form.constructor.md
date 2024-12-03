@@ -6,4 +6,4 @@ Initializes a new instance of the [`Form<TValidationError>`](https://github.com/
 public constructor()
 ```
 
-Source reference: [`src/forms/Form.ts:358`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/Form.ts#L358).
+Source reference: [`src/forms/Form.ts:358`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/Form.ts#L358).

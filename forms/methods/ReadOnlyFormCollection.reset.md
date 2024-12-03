@@ -8,4 +8,4 @@ Validation and other flags are reset, fields retain their current values.
 public reset(): void
 ```
 
-Source reference: [`src/forms/ReadOnlyFormCollection.ts:152`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/ReadOnlyFormCollection.ts#L152).
+Source reference: [`src/forms/ReadOnlyFormCollection.ts:152`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/ReadOnlyFormCollection.ts#L152).

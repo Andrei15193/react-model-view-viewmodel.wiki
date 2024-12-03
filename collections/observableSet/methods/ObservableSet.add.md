@@ -10,7 +10,7 @@ public add(
 ): this
 ```
 
-Source reference: [`src/collections/observableSet/ObservableSet.ts:23`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ObservableSet.ts#L23).
+Source reference: [`src/collections/observableSet/ObservableSet.ts:23`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ObservableSet.ts#L23).
 
 ### Parameters
 

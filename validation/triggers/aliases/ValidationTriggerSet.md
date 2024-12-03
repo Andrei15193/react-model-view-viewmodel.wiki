@@ -10,7 +10,7 @@ type ValidationTriggerSet
 | readonly (WellKnownValidationTrigger | ValidationTrigger)[];
 ```
 
-Source reference: [`src/validation/triggers/ValidationTriggerSelector.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/ValidationTriggerSelector.ts#L22).
+Source reference: [`src/validation/triggers/ValidationTriggerSelector.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/ValidationTriggerSelector.ts#L22).
 
 ### See also
 

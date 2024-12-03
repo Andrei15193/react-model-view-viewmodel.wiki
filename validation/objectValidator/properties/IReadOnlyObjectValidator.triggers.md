@@ -8,4 +8,4 @@ Property type: [IReadOnlyObservableSet](https://github.com/Andrei15193/react-mod
 readonly triggers: IReadOnlyObservableSet<WellKnownValidationTrigger | ValidationTrigger<unknown>>
 ```
 
-Source reference: [`src/validation/objectValidator/IReadOnlyObjectValidator.ts:25`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/objectValidator/IReadOnlyObjectValidator.ts#L25).
+Source reference: [`src/validation/objectValidator/IReadOnlyObjectValidator.ts:25`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/IReadOnlyObjectValidator.ts#L25).

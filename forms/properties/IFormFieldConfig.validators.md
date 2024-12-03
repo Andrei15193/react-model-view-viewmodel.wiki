@@ -8,4 +8,4 @@ Property type: [`readonly`](https://www.typescriptlang.org/docs/handbook/typescr
 readonly validators?: readonly (IValidator<FormField<TValue, TValidationError>, TValidationError> | ValidatorCallback<FormField<TValue, TValidationError>, TValidationError>)[]
 ```
 
-Source reference: [`src/forms/FormField.ts:27`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/FormField.ts#L27).
+Source reference: [`src/forms/FormField.ts:27`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormField.ts#L27).

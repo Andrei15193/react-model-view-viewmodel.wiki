@@ -9,7 +9,7 @@ interface ISetChangedEventHandler<TSubject, TItem>
     extends IEventHandler<TSubject, ISetChange<TItem>>
 ```
 
-Source reference: [`src/collections/observableSet/ISetChangedEventHandler.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ISetChangedEventHandler.ts#L9).
+Source reference: [`src/collections/observableSet/ISetChangedEventHandler.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ISetChangedEventHandler.ts#L9).
 
 ### Generic Parameters
 

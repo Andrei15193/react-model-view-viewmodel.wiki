@@ -8,4 +8,4 @@ Unsubscribes from map and item changes.
 protected unsubscribeFromTarget(): void
 ```
 
-Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:101`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/MapItemValidationTrigger.ts#L101).
+Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:101`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/MapItemValidationTrigger.ts#L101).

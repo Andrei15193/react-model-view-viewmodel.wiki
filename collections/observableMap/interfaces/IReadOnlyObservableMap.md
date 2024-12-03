@@ -9,7 +9,7 @@ interface IReadOnlyObservableMap<TKey, TItem>
     extends Iterable<[TKey, TItem]>, INotifyPropertiesChanged, INotifyMapChanged<TKey, TItem>
 ```
 
-Source reference: [`src/collections/observableMap/IReadOnlyObservableMap.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/IReadOnlyObservableMap.ts#L9).
+Source reference: [`src/collections/observableMap/IReadOnlyObservableMap.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/IReadOnlyObservableMap.ts#L9).
 
 ### Generic Parameters
 

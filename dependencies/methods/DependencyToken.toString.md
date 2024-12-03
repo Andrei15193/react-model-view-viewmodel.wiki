@@ -6,6 +6,6 @@ Gets the string representation of the dependency token.
 public toString(): string
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:148`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyResolver.ts#L148).
+Source reference: [`src/dependencies/IDependencyResolver.ts:148`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/IDependencyResolver.ts#L148).
 
 ### Returns: [`string`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)

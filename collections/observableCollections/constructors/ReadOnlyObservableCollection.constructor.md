@@ -8,7 +8,7 @@ public constructor(
 )
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:26`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L26).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:26`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L26).
 
 ### Parameters
 

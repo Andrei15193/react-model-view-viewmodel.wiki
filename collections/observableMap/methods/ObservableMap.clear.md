@@ -8,7 +8,7 @@ Empties the map of all entries.
 public clear(): void
 ```
 
-Source reference: [`src/collections/observableMap/ObservableMap.ts:43`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/ObservableMap.ts#L43).
+Source reference: [`src/collections/observableMap/ObservableMap.ts:43`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/ObservableMap.ts#L43).
 
 ### See also
 

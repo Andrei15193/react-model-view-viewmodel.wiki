@@ -6,4 +6,4 @@ A plug-in method that handles the actual event unsubscription to the [`Validatio
 protected abstract unsubscribeFromTarget(): void
 ```
 
-Source reference: [`src/validation/triggers/ValidationTrigger.ts:89`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/ValidationTrigger.ts#L89).
+Source reference: [`src/validation/triggers/ValidationTrigger.ts:89`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/ValidationTrigger.ts#L89).

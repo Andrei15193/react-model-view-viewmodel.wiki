@@ -8,4 +8,4 @@ Property type: [INotifyCollectionChanged](https://github.com/Andrei15193/react-m
 readonly collection: INotifyCollectionChanged<TItem> | Iterable<TItem, any, any>
 ```
 
-Source reference: [`src/validation/triggers/CollectionItemValidationTrigger.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/CollectionItemValidationTrigger.ts#L21).
+Source reference: [`src/validation/triggers/CollectionItemValidationTrigger.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/CollectionItemValidationTrigger.ts#L21).

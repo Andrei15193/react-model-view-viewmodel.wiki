@@ -9,10 +9,12 @@ protected onShouldTriggerValidation(
 ): boolean
 ```
 
-Source reference: [`src/forms/ReadOnlyFormCollection.ts:170`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/ReadOnlyFormCollection.ts#L170).
+Source reference: [`src/forms/ReadOnlyFormCollection.ts:172`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/ReadOnlyFormCollection.ts#L172).
 
 ### Parameters
 
 * **changedProperties**: [`readonly`](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-func.html#readonly-and-const) ([`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) [ReadOnlyFormCollection](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ReadOnlyFormCollection)\<_TForm_, _TValidationError_\>)[]
 
 ### Returns: [`boolean`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+Returns ``true`` if a validation should be triggered for the given changed properties; otherwise ``false``.

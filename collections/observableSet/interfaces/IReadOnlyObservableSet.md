@@ -9,7 +9,7 @@ interface IReadOnlyObservableSet<TItem>
     extends Iterable<TItem>, ISetLike<TItem>, INotifyPropertiesChanged, INotifySetChanged<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/IReadOnlyObservableSet.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/IReadOnlyObservableSet.ts#L9).
+Source reference: [`src/collections/observableSet/IReadOnlyObservableSet.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/IReadOnlyObservableSet.ts#L9).
 
 ### Generic Parameters
 

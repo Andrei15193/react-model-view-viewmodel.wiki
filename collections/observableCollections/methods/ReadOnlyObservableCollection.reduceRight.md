@@ -12,7 +12,7 @@ public reduceRight(
 ): TItem
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:447`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L447).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:447`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L447).
 
 ### Parameters
 
@@ -38,7 +38,7 @@ public reduceRight<TResult>(
 ): TResult
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:456`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L456).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:456`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L456).
 
 ### Generic Parameters
 

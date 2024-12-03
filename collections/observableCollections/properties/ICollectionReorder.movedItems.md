@@ -8,4 +8,4 @@ Property type: [`readonly`](https://www.typescriptlang.org/docs/handbook/typescr
 readonly movedItems: readonly ICollectionItemMove<TItem>[]
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ICollectionReorder.ts#L15).
+Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ICollectionReorder.ts#L15).

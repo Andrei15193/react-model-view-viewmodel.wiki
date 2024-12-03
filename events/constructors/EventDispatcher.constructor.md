@@ -6,4 +6,4 @@ Initializes a new instance of the [`EventDispatcher<TSubject, TEventArgs>`](http
 public constructor()
 ```
 
-Source reference: [`src/events/EventDispatcher.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/events/EventDispatcher.ts#L13).
+Source reference: [`src/events/EventDispatcher.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/events/EventDispatcher.ts#L13).

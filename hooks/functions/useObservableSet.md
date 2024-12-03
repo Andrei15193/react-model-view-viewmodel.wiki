@@ -8,7 +8,7 @@ function useObservableSet<TObservableSet extends undefined | null | INotifySetCh
 ): TObservableSet
 ```
 
-Source reference: [`src/hooks/UseObservableSet.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/hooks/UseObservableSet.ts#L11).
+Source reference: [`src/hooks/UseObservableSet.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/hooks/UseObservableSet.ts#L11).
 
 ### Generic Parameters
 

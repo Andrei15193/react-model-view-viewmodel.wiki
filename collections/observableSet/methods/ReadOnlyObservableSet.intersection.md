@@ -8,7 +8,7 @@ public intersection(
 ): Set<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:172`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ReadOnlyObservableSet.ts#L172).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:172`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L172).
 
 ### Parameters
 

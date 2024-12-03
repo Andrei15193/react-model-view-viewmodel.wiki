@@ -10,7 +10,7 @@ public sort(
 ): this
 ```
 
-Source reference: [`src/collections/observableCollections/ObservableCollection.ts:110`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/ObservableCollection.ts#L110).
+Source reference: [`src/collections/observableCollections/ObservableCollection.ts:110`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ObservableCollection.ts#L110).
 
 ### Parameters
 

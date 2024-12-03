@@ -10,7 +10,7 @@ fill(
 ): this
 ```
 
-Source reference: [`src/collections/observableCollections/IObservableCollection.ts:103`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IObservableCollection.ts#L103).
+Source reference: [`src/collections/observableCollections/IObservableCollection.ts:103`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IObservableCollection.ts#L103).
 
 ### Parameters
 

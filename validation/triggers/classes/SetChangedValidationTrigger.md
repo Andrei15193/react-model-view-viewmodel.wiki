@@ -9,7 +9,7 @@ class SetChangedValidationTrigger<TItem = unknown, TSet extends INotifySetChange
     extends ValidationTrigger<TSet>
 ```
 
-Source reference: [`src/validation/triggers/SetChangedValidationTrigger.ts:28`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/SetChangedValidationTrigger.ts#L28).
+Source reference: [`src/validation/triggers/SetChangedValidationTrigger.ts:28`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/SetChangedValidationTrigger.ts#L28).
 
 ### Generic Parameters
 

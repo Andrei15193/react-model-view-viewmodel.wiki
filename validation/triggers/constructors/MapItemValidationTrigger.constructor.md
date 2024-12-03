@@ -8,7 +8,7 @@ public constructor(
 )
 ```
 
-Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:59`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/triggers/MapItemValidationTrigger.ts#L59).
+Source reference: [`src/validation/triggers/MapItemValidationTrigger.ts:59`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/MapItemValidationTrigger.ts#L59).
 
 ### Parameters
 

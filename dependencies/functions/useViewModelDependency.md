@@ -19,7 +19,7 @@ function useViewModelDependency<TViewModel extends INotifyPropertiesChanged>(
 ): TViewModel
 ```
 
-Source reference: [`src/dependencies/UseViewModelDependency.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/UseViewModelDependency.ts#L30).
+Source reference: [`src/dependencies/UseViewModelDependency.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/UseViewModelDependency.ts#L30).
 
 ### Generic Parameters
 
@@ -63,7 +63,7 @@ function useViewModelDependency<TViewModel extends INotifyPropertiesChanged, TAd
 ): TViewModel
 ```
 
-Source reference: [`src/dependencies/UseViewModelDependency.ts:57`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/UseViewModelDependency.ts#L57).
+Source reference: [`src/dependencies/UseViewModelDependency.ts:57`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/UseViewModelDependency.ts#L57).
 
 ### Generic Parameters
 

@@ -6,7 +6,7 @@ Empties the map of all entries.
 clear(): void
 ```
 
-Source reference: [`src/collections/observableMap/IObservableMap.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableMap/IObservableMap.ts#L30).
+Source reference: [`src/collections/observableMap/IObservableMap.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/IObservableMap.ts#L30).
 
 ### See also
 

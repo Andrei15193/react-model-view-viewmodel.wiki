@@ -8,4 +8,4 @@ Property type: [`readonly`](https://www.typescriptlang.org/docs/handbook/typescr
 readonly addedItems: readonly TItem[]
 ```
 
-Source reference: [`src/collections/observableSet/ISetChange.ts:7`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ISetChange.ts#L7).
+Source reference: [`src/collections/observableSet/ISetChange.ts:7`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ISetChange.ts#L7).

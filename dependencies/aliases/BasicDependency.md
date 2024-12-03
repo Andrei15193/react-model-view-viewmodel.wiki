@@ -9,7 +9,7 @@ type BasicDependency<T> = {
 };
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:78`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/dependencies/IDependencyResolver.ts#L78).
+Source reference: [`src/dependencies/IDependencyResolver.ts:78`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/IDependencyResolver.ts#L78).
 
 ### Generic Parameters
 

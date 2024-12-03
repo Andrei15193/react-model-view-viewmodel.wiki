@@ -8,7 +8,7 @@ onAdd(
 ): void
 ```
 
-Source reference: [`src/validation/IValidator.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/IValidator.ts#L15).
+Source reference: [`src/validation/IValidator.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/IValidator.ts#L15).
 
 ### Parameters
 

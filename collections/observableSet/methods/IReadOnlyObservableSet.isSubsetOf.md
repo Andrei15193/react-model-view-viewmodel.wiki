@@ -8,7 +8,7 @@ isSubsetOf(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableSet/IReadOnlyObservableSet.ts:66`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/IReadOnlyObservableSet.ts#L66).
+Source reference: [`src/collections/observableSet/IReadOnlyObservableSet.ts:66`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/IReadOnlyObservableSet.ts#L66).
 
 ### Parameters
 

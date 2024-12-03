@@ -9,7 +9,7 @@ interface IObjectValidator<TValidatable extends IValidatable<TValidationError> |
     extends IReadOnlyObjectValidator<TValidatable, TValidationError>
 ```
 
-Source reference: [`src/validation/objectValidator/IObjectValidator.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/objectValidator/IObjectValidator.ts#L13).
+Source reference: [`src/validation/objectValidator/IObjectValidator.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/IObjectValidator.ts#L13).
 
 ### Generic Parameters
 

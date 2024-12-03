@@ -9,7 +9,7 @@ with(
 ): TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:69`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L69).
+Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:69`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L69).
 
 ### Parameters
 

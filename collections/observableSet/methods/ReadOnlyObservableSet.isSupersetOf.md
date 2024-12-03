@@ -8,7 +8,7 @@ public isSupersetOf(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:139`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/collections/observableSet/ReadOnlyObservableSet.ts#L139).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:139`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L139).
 
 ### Parameters
 

@@ -12,7 +12,7 @@ class FormCollection<TForm extends Form<TValidationError>, TValidationError = st
     implements IFormCollection<TForm, TValidationError>
 ```
 
-Source reference: [`src/forms/FormCollection.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/forms/FormCollection.ts#L14).
+Source reference: [`src/forms/FormCollection.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormCollection.ts#L14).
 
 ### Generic Parameters
 

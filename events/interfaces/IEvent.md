@@ -6,7 +6,7 @@ Represents an event to which objects can subscribe and unsubscribe from. Similar
 interface IEvent<TSubject, TEventArgs = void>
 ```
 
-Source reference: [`src/events/IEvent.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/events/IEvent.ts#L8).
+Source reference: [`src/events/IEvent.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/events/IEvent.ts#L8).
 
 ### Generic Parameters
 

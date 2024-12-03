@@ -7,7 +7,7 @@ additional actions need to be performed, such as flags, when a validator is adde
 interface IValidator<TValidatable extends IReadOnlyValidatable<TValidationError>, TValidationError = string>
 ```
 
-Source reference: [`src/validation/IValidator.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.0/src/validation/IValidator.ts#L10).
+Source reference: [`src/validation/IValidator.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/IValidator.ts#L10).
 
 ### Generic Parameters
 
