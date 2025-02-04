@@ -6,7 +6,7 @@ Converts the observable map to a native JavaScript [Map](https://developer.mozil
 toMap(): Map<TKey, TItem>
 ```
 
-Source reference: [`src/collections/observableMap/IReadOnlyObservableMap.ts:73`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/IReadOnlyObservableMap.ts#L73).
+Source reference: [`src/collections/observableMap/IReadOnlyObservableMap.ts:73`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/IReadOnlyObservableMap.ts#L73).
 
 ### Returns: [Map](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Map)\<_TKey_, _TItem_\>
 

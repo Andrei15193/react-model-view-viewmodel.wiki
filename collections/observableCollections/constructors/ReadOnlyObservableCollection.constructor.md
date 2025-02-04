@@ -4,13 +4,13 @@ Initializes a new instance of the [`ReadOnlyObservableCollection<TItem>`](https:
 
 ```ts
 public constructor(
-  items?: Iterable<TItem, any, any>
+  items?: Iterable<TItem>
 )
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:26`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L26).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:26`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L26).
 
 ### Parameters
 
-* **items**: [Iterable](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol)\<_TItem_, [`any`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#any), [`any`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#any)\>  
+* **items**: [Iterable](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol)\<_TItem_\>  
 The items to initialize the collection with.

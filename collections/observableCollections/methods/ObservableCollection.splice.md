@@ -12,7 +12,7 @@ public splice(
 ): TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/ObservableCollection.ts:100`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ObservableCollection.ts#L100).
+Source reference: [`src/collections/observableCollections/ObservableCollection.ts:100`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ObservableCollection.ts#L100).
 
 ### Parameters
 

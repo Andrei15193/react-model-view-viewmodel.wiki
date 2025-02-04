@@ -7,7 +7,7 @@ while singletons are unique from the scope that configured them downwards.
 public createScope(): IDependencyResolver
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:32`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyContainer.ts#L32).
+Source reference: [`src/dependencies/DependencyContainer.ts:31`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/DependencyContainer.ts#L31).
 
 ### Returns: [IDependencyResolver](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IDependencyResolver)
 

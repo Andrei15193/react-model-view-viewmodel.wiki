@@ -6,7 +6,7 @@ Represents the map changed validation trigger configuration.
 interface IMapChangedValidationTriggerConfig<TKey = unknown, TItem = unknown, TMap extends INotifyMapChanged<TKey, TItem> = INotifyMapChanged<TKey, TItem>>
 ```
 
-Source reference: [`src/validation/triggers/MapChangedValidationTrigger.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/MapChangedValidationTrigger.ts#L10).
+Source reference: [`src/validation/triggers/MapChangedValidationTrigger.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/triggers/MapChangedValidationTrigger.ts#L10).
 
 ### Generic Parameters
 

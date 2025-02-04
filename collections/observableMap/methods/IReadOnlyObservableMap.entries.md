@@ -3,12 +3,12 @@
 Gets an iterator that provides each element in the map in an key-item tupple.
 
 ```ts
-entries(): IterableIterator<[TKey, TItem], any, any>
+entries(): IterableIterator<[TKey, TItem]>
 ```
 
-Source reference: [`src/collections/observableMap/IReadOnlyObservableMap.ts:28`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/IReadOnlyObservableMap.ts#L28).
+Source reference: [`src/collections/observableMap/IReadOnlyObservableMap.ts:28`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/IReadOnlyObservableMap.ts#L28).
 
-### Returns: [IterableIterator](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterator_protocol)\<\[_TKey_, _TItem_\], [`any`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#any), [`any`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#any)\>
+### Returns: [IterableIterator](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterator_protocol)\<\[_TKey_, _TItem_\]\>
 
 An iterator going over key-item pairs for each element in the map.
 

@@ -12,7 +12,7 @@ public splice(
 ): TForm[]
 ```
 
-Source reference: [`src/forms/FormCollection.ts:105`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormCollection.ts#L105).
+Source reference: [`src/forms/FormCollection.ts:105`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormCollection.ts#L105).
 
 ### Parameters
 

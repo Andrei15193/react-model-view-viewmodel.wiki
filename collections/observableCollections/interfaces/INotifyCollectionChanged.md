@@ -9,7 +9,7 @@ event handlers receive all the relevant information to easily reproduce the oper
 interface INotifyCollectionChanged<TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/INotifyCollectionChanged.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/INotifyCollectionChanged.ts#L11).
+Source reference: [`src/collections/observableCollections/INotifyCollectionChanged.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/INotifyCollectionChanged.ts#L11).
 
 ### Generic Parameters
 

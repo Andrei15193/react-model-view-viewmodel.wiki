@@ -10,7 +10,7 @@ public delete(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableSet/ObservableSet.ts:33`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ObservableSet.ts#L33).
+Source reference: [`src/collections/observableSet/ObservableSet.ts:33`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableSet/ObservableSet.ts#L33).
 
 ### Parameters
 

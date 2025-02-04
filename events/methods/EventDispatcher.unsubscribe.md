@@ -8,7 +8,7 @@ public unsubscribe<TEventHandler extends IEventHandler<TSubject, TEventArgs>>(
 ): void
 ```
 
-Source reference: [`src/events/EventDispatcher.ts:29`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/events/EventDispatcher.ts#L29).
+Source reference: [`src/events/EventDispatcher.ts:29`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/events/EventDispatcher.ts#L29).
 
 ### Generic Parameters
 

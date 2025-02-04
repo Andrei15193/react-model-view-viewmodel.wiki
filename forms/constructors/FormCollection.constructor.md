@@ -4,13 +4,13 @@ Initializes a new instance of the [`FormCollection<TForm, TValidationError>`](ht
 
 ```ts
 public constructor(
-  sections?: Iterable<TForm, any, any>
+  sections?: Iterable<TForm>
 )
 ```
 
-Source reference: [`src/forms/FormCollection.ts:19`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormCollection.ts#L19).
+Source reference: [`src/forms/FormCollection.ts:19`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormCollection.ts#L19).
 
 ### Parameters
 
-* **sections**: [Iterable](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol)\<_TForm_, [`any`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#any), [`any`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#any)\>  
+* **sections**: [Iterable](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol)\<_TForm_\>  
 The sections to initialize the collection with.

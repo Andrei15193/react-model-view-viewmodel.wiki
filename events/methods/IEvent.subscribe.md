@@ -8,7 +8,7 @@ subscribe<TEventHandler extends IEventHandler<TSubject, TEventArgs>>(
 ): void
 ```
 
-Source reference: [`src/events/IEvent.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/events/IEvent.ts#L13).
+Source reference: [`src/events/IEvent.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/events/IEvent.ts#L13).
 
 ### Generic Parameters
 

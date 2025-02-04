@@ -9,7 +9,7 @@ interface ICollectionReorderedEvent<TSubject, TItem>
     extends IEvent<TSubject, ICollectionReorder<TItem>>
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionReorderedEvent.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ICollectionReorderedEvent.ts#L9).
+Source reference: [`src/collections/observableCollections/ICollectionReorderedEvent.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ICollectionReorderedEvent.ts#L9).
 
 ### Generic Parameters
 

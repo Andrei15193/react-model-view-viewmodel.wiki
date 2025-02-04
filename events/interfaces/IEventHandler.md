@@ -6,7 +6,7 @@ An event handler used to subscribe to events. Similar to an EventHandler delegat
 interface IEventHandler<TSubject, TEventArgs = void>
 ```
 
-Source reference: [`src/events/IEventHandler.ts:6`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/events/IEventHandler.ts#L6).
+Source reference: [`src/events/IEventHandler.ts:6`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/events/IEventHandler.ts#L6).
 
 ### Generic Parameters
 

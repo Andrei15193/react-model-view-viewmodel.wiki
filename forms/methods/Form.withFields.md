@@ -11,7 +11,7 @@ protected withFields(
 ): IObservableCollection<FormField<any, TValidationError>>
 ```
 
-Source reference: [`src/forms/Form.ts:704`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/Form.ts#L704).
+Source reference: [`src/forms/Form.ts:701`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/Form.ts#L701).
 
 ### Parameters
 

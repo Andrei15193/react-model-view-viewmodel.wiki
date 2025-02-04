@@ -9,7 +9,7 @@ handle(
 ): void
 ```
 
-Source reference: [`src/viewModels/IPropertiesChangedEventHandler.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/viewModels/IPropertiesChangedEventHandler.ts#L13).
+Source reference: [`src/viewModels/IPropertiesChangedEventHandler.ts:13`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/viewModels/IPropertiesChangedEventHandler.ts#L13).
 
 ### Parameters
 

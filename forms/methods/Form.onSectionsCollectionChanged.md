@@ -9,7 +9,7 @@ protected onSectionsCollectionChanged(
 ): void
 ```
 
-Source reference: [`src/forms/Form.ts:868`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/Form.ts#L868).
+Source reference: [`src/forms/Form.ts:865`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/Form.ts#L865).
 
 ### Parameters
 

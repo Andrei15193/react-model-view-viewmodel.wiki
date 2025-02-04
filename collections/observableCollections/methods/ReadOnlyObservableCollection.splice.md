@@ -10,7 +10,7 @@ protected splice(
 ): TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:909`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L909).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:913`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L913).
 
 ### Parameters
 

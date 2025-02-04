@@ -9,7 +9,7 @@ withItemSetup(
 ): this
 ```
 
-Source reference: [`src/forms/IConfigurableFormCollection.ts:24`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/IConfigurableFormCollection.ts#L24).
+Source reference: [`src/forms/IConfigurableFormCollection.ts:24`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/IConfigurableFormCollection.ts#L24).
 
 ### Parameters
 

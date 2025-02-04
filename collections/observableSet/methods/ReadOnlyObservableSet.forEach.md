@@ -9,7 +9,7 @@ public forEach<TContext>(
 ): void
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:235`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L235).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:237`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableSet/ReadOnlyObservableSet.ts#L237).
 
 ### Generic Parameters
 

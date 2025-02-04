@@ -8,4 +8,4 @@ Property type: [ICollectionChangedEvent](https://github.com/Andrei15193/react-mo
 readonly collectionChanged: ICollectionChangedEvent<INotifyCollectionChanged<TItem>, TItem>
 ```
 
-Source reference: [`src/collections/observableCollections/INotifyCollectionChanged.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/INotifyCollectionChanged.ts#L15).
+Source reference: [`src/collections/observableCollections/INotifyCollectionChanged.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/INotifyCollectionChanged.ts#L15).

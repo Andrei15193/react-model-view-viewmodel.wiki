@@ -9,7 +9,7 @@ class FormField<TValue, TValidationError = string>
     extends Validatable<TValidationError>
 ```
 
-Source reference: [`src/forms/FormField.ts:169`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormField.ts#L169).
+Source reference: [`src/forms/FormField.ts:169`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormField.ts#L169).
 
 ### Generic Parameters
 

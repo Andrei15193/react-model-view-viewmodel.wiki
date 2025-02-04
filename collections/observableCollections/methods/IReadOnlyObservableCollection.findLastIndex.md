@@ -9,7 +9,7 @@ findLastIndex<TContext>(
 ): number
 ```
 
-Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:125`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L125).
+Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:125`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L125).
 
 ### Generic Parameters
 

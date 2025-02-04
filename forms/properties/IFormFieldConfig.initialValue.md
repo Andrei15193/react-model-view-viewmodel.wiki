@@ -8,4 +8,4 @@ Property type: _TValue_.
 readonly initialValue: TValue
 ```
 
-Source reference: [`src/forms/FormField.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormField.ts#L22).
+Source reference: [`src/forms/FormField.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormField.ts#L22).

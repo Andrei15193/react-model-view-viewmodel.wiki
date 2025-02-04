@@ -8,7 +8,7 @@ protected delete(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:160`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/ReadOnlyObservableMap.ts#L160).
+Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:163`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/ReadOnlyObservableMap.ts#L163).
 
 ### Parameters
 

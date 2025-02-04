@@ -8,4 +8,4 @@ Property type: [IObservableCollection](https://github.com/Andrei15193/react-mode
 readonly validators: IObservableCollection<IValidator<TValidatable, TValidationError>>
 ```
 
-Source reference: [`src/validation/objectValidator/IObjectValidator.ts:17`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/IObjectValidator.ts#L17).
+Source reference: [`src/validation/objectValidator/IObjectValidator.ts:17`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/objectValidator/IObjectValidator.ts#L17).

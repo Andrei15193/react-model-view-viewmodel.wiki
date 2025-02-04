@@ -6,7 +6,7 @@ Represents the set item validation trigger configuration.
 interface ISetItemValidationTriggerConfig<TItem>
 ```
 
-Source reference: [`src/validation/triggers/SetItemValidationTrigger.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/SetItemValidationTrigger.ts#L16).
+Source reference: [`src/validation/triggers/SetItemValidationTrigger.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/triggers/SetItemValidationTrigger.ts#L16).
 
 ### Generic Parameters
 

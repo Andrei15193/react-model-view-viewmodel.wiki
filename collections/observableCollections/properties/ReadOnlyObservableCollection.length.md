@@ -10,8 +10,8 @@ protected set length(value: number)
 ```
 
 Source references:
-* [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:58`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L58)
-* [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:67`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L67)
+* [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:57`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L57)
+* [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:66`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L66)
 
 ### See also
 

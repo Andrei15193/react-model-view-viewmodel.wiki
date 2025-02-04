@@ -8,7 +8,7 @@ Property type: [`number`](https://developer.mozilla.org/docs/Web/JavaScript/Refe
  length: number
 ```
 
-Source reference: [`src/forms/IFormCollection.ts:17`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/IFormCollection.ts#L17).
+Source reference: [`src/forms/IFormCollection.ts:17`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/IFormCollection.ts#L17).
 
 ### See also
 

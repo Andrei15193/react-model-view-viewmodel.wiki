@@ -8,7 +8,7 @@ public add(
 ): this
 ```
 
-Source reference: [`src/validation/objectValidator/ObjectValidator.ts:113`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/ObjectValidator.ts#L113).
+Source reference: [`src/validation/objectValidator/ObjectValidator.ts:111`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/objectValidator/ObjectValidator.ts#L111).
 
 ### Parameters
 

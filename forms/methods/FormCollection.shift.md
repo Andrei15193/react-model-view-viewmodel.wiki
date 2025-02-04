@@ -8,7 +8,7 @@ Removes the first element from the collection and returns it. If the collection 
 public shift(): undefined | TForm
 ```
 
-Source reference: [`src/forms/FormCollection.ts:73`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormCollection.ts#L73).
+Source reference: [`src/forms/FormCollection.ts:73`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormCollection.ts#L73).
 
 ### Returns: [`undefined`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined) | _TForm_
 

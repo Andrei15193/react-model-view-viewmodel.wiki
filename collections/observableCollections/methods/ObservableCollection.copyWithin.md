@@ -12,7 +12,7 @@ public copyWithin(
 ): this
 ```
 
-Source reference: [`src/collections/observableCollections/ObservableCollection.ts:130`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ObservableCollection.ts#L130).
+Source reference: [`src/collections/observableCollections/ObservableCollection.ts:130`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ObservableCollection.ts#L130).
 
 ### Parameters
 

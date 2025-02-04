@@ -6,6 +6,6 @@ Resets the validator configuraiton, removes all triggers and validators and sets
 reset(): this
 ```
 
-Source reference: [`src/validation/objectValidator/IObjectValidator.ts:33`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/IObjectValidator.ts#L33).
+Source reference: [`src/validation/objectValidator/IObjectValidator.ts:33`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/objectValidator/IObjectValidator.ts#L33).
 
 ### Returns: [`this`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/this)

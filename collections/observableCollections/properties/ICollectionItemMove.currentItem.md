@@ -8,4 +8,4 @@ Property type: _TItem_.
 readonly currentItem: TItem
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:44`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ICollectionReorder.ts#L44).
+Source reference: [`src/collections/observableCollections/ICollectionReorder.ts:44`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ICollectionReorder.ts#L44).

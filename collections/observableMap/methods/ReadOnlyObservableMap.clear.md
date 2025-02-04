@@ -6,7 +6,7 @@ Empties the map of all entries.
 protected clear(): void
 ```
 
-Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:182`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/ReadOnlyObservableMap.ts#L182).
+Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:185`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/ReadOnlyObservableMap.ts#L185).
 
 ### See also
 

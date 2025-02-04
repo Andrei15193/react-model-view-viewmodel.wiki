@@ -11,7 +11,7 @@ class ObservableMap<TKey, TItem>
     implements IObservableMap<TKey, TItem>
 ```
 
-Source reference: [`src/collections/observableMap/ObservableMap.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/ObservableMap.ts#L9).
+Source reference: [`src/collections/observableMap/ObservableMap.ts:9`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/ObservableMap.ts#L9).
 
 ### Generic Parameters
 

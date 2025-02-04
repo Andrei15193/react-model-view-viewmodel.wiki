@@ -8,5 +8,5 @@ public set initialValue(value: TValue)
 ```
 
 Source references:
-* [`src/forms/FormField.ts:241`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormField.ts#L241)
-* [`src/forms/FormField.ts:248`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormField.ts#L248)
+* [`src/forms/FormField.ts:242`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormField.ts#L242)
+* [`src/forms/FormField.ts:249`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormField.ts#L249)

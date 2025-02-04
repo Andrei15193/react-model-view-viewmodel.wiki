@@ -8,7 +8,7 @@ Empties the set of all items.
 public clear(): void
 ```
 
-Source reference: [`src/collections/observableSet/ObservableSet.ts:41`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ObservableSet.ts#L41).
+Source reference: [`src/collections/observableSet/ObservableSet.ts:41`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableSet/ObservableSet.ts#L41).
 
 ### See also
 

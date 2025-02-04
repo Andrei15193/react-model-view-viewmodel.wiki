@@ -9,7 +9,7 @@ interface IObservableMap<TKey, TItem>
     extends IReadOnlyObservableMap<TKey, TItem>
 ```
 
-Source reference: [`src/collections/observableMap/IObservableMap.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/IObservableMap.ts#L8).
+Source reference: [`src/collections/observableMap/IObservableMap.ts:8`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/IObservableMap.ts#L8).
 
 ### Generic Parameters
 

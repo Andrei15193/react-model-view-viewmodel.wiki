@@ -8,4 +8,4 @@ Property type: [`readonly`](https://www.typescriptlang.org/docs/handbook/typescr
 readonly removedItems: readonly TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionChange.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ICollectionChange.ts#L11).
+Source reference: [`src/collections/observableCollections/ICollectionChange.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ICollectionChange.ts#L11).

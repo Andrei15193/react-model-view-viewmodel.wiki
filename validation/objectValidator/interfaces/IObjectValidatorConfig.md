@@ -6,7 +6,7 @@ Represents the object validator configuration.
 interface IObjectValidatorConfig<TValidatable extends IValidatable<TValidationError> | INotifyPropertiesChanged, TValidationError = string>
 ```
 
-Source reference: [`src/validation/objectValidator/ObjectValidator.ts:15`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/ObjectValidator.ts#L15).
+Source reference: [`src/validation/objectValidator/ObjectValidator.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/objectValidator/ObjectValidator.ts#L14).
 
 ### Generic Parameters
 

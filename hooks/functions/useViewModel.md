@@ -12,7 +12,7 @@ function useViewModel<TViewModel extends undefined | null | INotifyPropertiesCha
 ): TViewModel
 ```
 
-Source reference: [`src/hooks/UseViewModel.ts:22`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/hooks/UseViewModel.ts#L22).
+Source reference: [`src/hooks/UseViewModel.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/hooks/UseViewModel.ts#L21).
 
 ### Generic Parameters
 
@@ -39,7 +39,7 @@ function useViewModel<TViewModel extends INotifyPropertiesChanged>(
 ): TViewModel
 ```
 
-Source reference: [`src/hooks/UseViewModel.ts:30`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/hooks/UseViewModel.ts#L30).
+Source reference: [`src/hooks/UseViewModel.ts:29`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/hooks/UseViewModel.ts#L29).
 
 ### Generic Parameters
 
@@ -67,7 +67,7 @@ function useViewModel<TViewModel extends INotifyPropertiesChanged, TConstructorA
 ): TViewModel
 ```
 
-Source reference: [`src/hooks/UseViewModel.ts:40`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/hooks/UseViewModel.ts#L40).
+Source reference: [`src/hooks/UseViewModel.ts:39`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/hooks/UseViewModel.ts#L39).
 
 ### Generic Parameters
 

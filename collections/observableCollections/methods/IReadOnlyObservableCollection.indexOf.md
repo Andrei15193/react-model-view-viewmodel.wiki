@@ -9,7 +9,7 @@ indexOf(
 ): number
 ```
 
-Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:96`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L96).
+Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:96`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L96).
 
 ### Parameters
 

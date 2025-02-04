@@ -8,4 +8,4 @@ Property type: [IPropertiesChangedEvent](https://github.com/Andrei15193/react-mo
 readonly propertiesChanged: IPropertiesChangedEvent<INotifyPropertiesChanged>
 ```
 
-Source reference: [`src/viewModels/INotifyPropertiesChanged.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/viewModels/INotifyPropertiesChanged.ts#L10).
+Source reference: [`src/viewModels/INotifyPropertiesChanged.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/viewModels/INotifyPropertiesChanged.ts#L10).

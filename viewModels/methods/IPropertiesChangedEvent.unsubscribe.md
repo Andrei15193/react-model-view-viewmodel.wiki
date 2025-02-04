@@ -8,7 +8,7 @@ unsubscribe<TEventHandler extends IPropertiesChangedEventHandler<T>>(
 ): void
 ```
 
-Source reference: [`src/viewModels/IPropertiesChangedEvent.ts:19`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/viewModels/IPropertiesChangedEvent.ts#L19).
+Source reference: [`src/viewModels/IPropertiesChangedEvent.ts:19`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/viewModels/IPropertiesChangedEvent.ts#L19).
 
 ### Generic Parameters
 

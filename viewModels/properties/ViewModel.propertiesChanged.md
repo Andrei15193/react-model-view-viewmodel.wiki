@@ -8,4 +8,4 @@ Property type: [IPropertiesChangedEvent](https://github.com/Andrei15193/react-mo
 public get propertiesChanged(): IPropertiesChangedEvent<this>
 ```
 
-Source reference: [`src/viewModels/ViewModel.ts:20`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/viewModels/ViewModel.ts#L20).
+Source reference: [`src/viewModels/ViewModel.ts:20`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/viewModels/ViewModel.ts#L20).

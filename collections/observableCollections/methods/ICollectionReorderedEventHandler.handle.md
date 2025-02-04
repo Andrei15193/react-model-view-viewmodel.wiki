@@ -9,7 +9,7 @@ handle(
 ): void
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionReorderedEventHandler.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ICollectionReorderedEventHandler.ts#L10).
+Source reference: [`src/collections/observableCollections/ICollectionReorderedEventHandler.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ICollectionReorderedEventHandler.ts#L10).
 
 ### Parameters
 

@@ -13,7 +13,7 @@ class ReadOnlyFormCollection<TForm extends Form<TValidationError>, TValidationEr
     implements IReadOnlyFormCollection<TForm, TValidationError>, IValidatable<TValidationError>
 ```
 
-Source reference: [`src/forms/ReadOnlyFormCollection.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/ReadOnlyFormCollection.ts#L16).
+Source reference: [`src/forms/ReadOnlyFormCollection.ts:16`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/ReadOnlyFormCollection.ts#L16).
 
 ### Generic Parameters
 

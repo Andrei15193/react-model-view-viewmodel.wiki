@@ -7,7 +7,7 @@ type ValidatorCallback<TValidatable extends IReadOnlyValidatable<TValidationErro
   = IValidator<TValidatable, TValidationError>["validate"];
 ```
 
-Source reference: [`src/validation/IValidator.ts:35`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/IValidator.ts#L35).
+Source reference: [`src/validation/IValidator.ts:35`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/IValidator.ts#L35).
 
 ### Generic Parameters
 

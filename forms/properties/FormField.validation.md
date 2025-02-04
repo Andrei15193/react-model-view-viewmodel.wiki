@@ -8,7 +8,7 @@ Property type: [IObjectValidator](https://github.com/Andrei15193/react-model-vie
 public readonly validation: IObjectValidator<FormField<TValue, TValidationError>, TValidationError>
 ```
 
-Source reference: [`src/forms/FormField.ts:260`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormField.ts#L260).
+Source reference: [`src/forms/FormField.ts:261`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormField.ts#L261).
 
 ### See also
 

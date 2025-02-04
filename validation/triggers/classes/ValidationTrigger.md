@@ -9,7 +9,7 @@ This is an abstract class.
 abstract class ValidationTrigger<TTrigger = unknown>
 ```
 
-Source reference: [`src/validation/triggers/ValidationTrigger.ts:41`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/ValidationTrigger.ts#L41).
+Source reference: [`src/validation/triggers/ValidationTrigger.ts:41`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/triggers/ValidationTrigger.ts#L41).
 
 ### Generic Parameters
 

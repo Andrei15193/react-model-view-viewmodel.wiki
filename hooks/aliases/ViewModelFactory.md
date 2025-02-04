@@ -7,7 +7,7 @@ type ViewModelFactory<TViewModel extends INotifyPropertiesChanged | null | undef
   = () => TViewModel;
 ```
 
-Source reference: [`src/hooks/UseViewModelMemo.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/hooks/UseViewModelMemo.ts#L11).
+Source reference: [`src/hooks/UseViewModelMemo.ts:11`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/hooks/UseViewModelMemo.ts#L11).
 
 ### Generic Parameters
 

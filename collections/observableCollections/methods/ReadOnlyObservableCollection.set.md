@@ -9,7 +9,7 @@ protected set(
 ): number
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:856`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L856).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:860`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L860).
 
 ### Parameters
 

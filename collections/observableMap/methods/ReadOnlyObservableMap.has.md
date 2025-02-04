@@ -8,7 +8,7 @@ public has(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:87`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/ReadOnlyObservableMap.ts#L87).
+Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:90`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/ReadOnlyObservableMap.ts#L90).
 
 ### Parameters
 

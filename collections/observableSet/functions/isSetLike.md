@@ -6,7 +6,7 @@ function isSetLike<TItem>(
 ): maybeSetLike is ISetLike<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/isSetLike.ts:3`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/isSetLike.ts#L3).
+Source reference: [`src/collections/observableSet/isSetLike.ts:3`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableSet/isSetLike.ts#L3).
 
 ### Generic Parameters
 

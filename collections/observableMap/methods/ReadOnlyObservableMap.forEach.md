@@ -9,7 +9,7 @@ public forEach<TContext = void>(
 ): void
 ```
 
-Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:108`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/ReadOnlyObservableMap.ts#L108).
+Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:111`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/ReadOnlyObservableMap.ts#L111).
 
 ### Generic Parameters
 

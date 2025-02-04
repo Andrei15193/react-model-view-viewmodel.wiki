@@ -9,7 +9,7 @@ public map<TResult, TContext = void>(
 ): TResult[]
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:356`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L356).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:360`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L360).
 
 ### Generic Parameters
 

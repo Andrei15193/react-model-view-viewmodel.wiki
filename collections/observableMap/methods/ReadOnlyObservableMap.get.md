@@ -8,7 +8,7 @@ public get(
 ): undefined | TItem
 ```
 
-Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:97`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/ReadOnlyObservableMap.ts#L97).
+Source reference: [`src/collections/observableMap/ReadOnlyObservableMap.ts:100`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/ReadOnlyObservableMap.ts#L100).
 
 ### Parameters
 

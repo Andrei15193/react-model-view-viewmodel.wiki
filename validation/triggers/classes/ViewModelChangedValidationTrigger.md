@@ -9,7 +9,7 @@ class ViewModelChangedValidationTrigger<TViewModel extends INotifyPropertiesChan
     extends ValidationTrigger<TViewModel>
 ```
 
-Source reference: [`src/validation/triggers/ViewModelChangedValidationTrigger.ts:26`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/ViewModelChangedValidationTrigger.ts#L26).
+Source reference: [`src/validation/triggers/ViewModelChangedValidationTrigger.ts:26`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/triggers/ViewModelChangedValidationTrigger.ts#L26).
 
 ### Generic Parameters
 

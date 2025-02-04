@@ -12,8 +12,8 @@ public set length(value: number)
 ```
 
 Source references:
-* [`src/forms/FormCollection.ts:27`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormCollection.ts#L27)
-* [`src/forms/FormCollection.ts:35`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/FormCollection.ts#L35)
+* [`src/forms/FormCollection.ts:27`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormCollection.ts#L27)
+* [`src/forms/FormCollection.ts:35`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/FormCollection.ts#L35)
 
 ### See also
 

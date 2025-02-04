@@ -6,7 +6,7 @@ Converts the observable collection to a native JavaScript [Array](https://develo
 toArray(): TItem[]
 ```
 
-Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:281`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L281).
+Source reference: [`src/collections/observableCollections/IReadOnlyObservableCollection.ts:281`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/IReadOnlyObservableCollection.ts#L281).
 
 ### Returns: _TItem_[]
 

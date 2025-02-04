@@ -9,7 +9,7 @@ public dispatch(
 ): void
 ```
 
-Source reference: [`src/events/EventDispatcher.ts:40`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/events/EventDispatcher.ts#L40).
+Source reference: [`src/events/EventDispatcher.ts:40`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/events/EventDispatcher.ts#L40).
 
 ### Parameters
 

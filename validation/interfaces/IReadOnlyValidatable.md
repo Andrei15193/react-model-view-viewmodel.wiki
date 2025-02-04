@@ -6,7 +6,7 @@ Represents a read-only validatable object.
 interface IReadOnlyValidatable<TValidationError = string>
 ```
 
-Source reference: [`src/validation/IReadOnlyValidatable.ts:5`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/IReadOnlyValidatable.ts#L5).
+Source reference: [`src/validation/IReadOnlyValidatable.ts:5`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/IReadOnlyValidatable.ts#L5).
 
 ### Generic Parameters
 

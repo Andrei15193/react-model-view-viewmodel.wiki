@@ -10,4 +10,4 @@ Property type: [`boolean`](https://developer.mozilla.org/docs/Web/JavaScript/Ref
 public get isInvalid(): boolean
 ```
 
-Source reference: [`src/forms/Form.ts:648`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/Form.ts#L648).
+Source reference: [`src/forms/Form.ts:645`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/Form.ts#L645).

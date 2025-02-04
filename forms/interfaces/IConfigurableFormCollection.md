@@ -7,7 +7,7 @@ and neeeding to add validation for each based on the state of an entity or the f
 interface IConfigurableFormCollection<TSection extends Form<TValidationError>, TValidationError = string>
 ```
 
-Source reference: [`src/forms/IConfigurableFormCollection.ts:18`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/IConfigurableFormCollection.ts#L18).
+Source reference: [`src/forms/IConfigurableFormCollection.ts:18`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/IConfigurableFormCollection.ts#L18).
 
 ### Generic Parameters
 

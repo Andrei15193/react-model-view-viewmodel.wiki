@@ -10,7 +10,7 @@ protected copyWithin(
 ): this
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:1077`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L1077).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:1081`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L1081).
 
 ### Parameters
 

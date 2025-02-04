@@ -12,7 +12,7 @@ public registerSingletonType<T>(
 ): DependencyContainer
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:42`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyContainer.ts#L42).
+Source reference: [`src/dependencies/DependencyContainer.ts:41`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/DependencyContainer.ts#L41).
 
 ### Generic Parameters
 
@@ -38,7 +38,7 @@ public registerSingletonType<T>(
 ): DependencyContainer
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:50`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyContainer.ts#L50).
+Source reference: [`src/dependencies/DependencyContainer.ts:49`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/DependencyContainer.ts#L49).
 
 ### Generic Parameters
 

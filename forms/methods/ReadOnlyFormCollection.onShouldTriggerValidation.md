@@ -9,7 +9,7 @@ protected onShouldTriggerValidation(
 ): boolean
 ```
 
-Source reference: [`src/forms/ReadOnlyFormCollection.ts:172`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/ReadOnlyFormCollection.ts#L172).
+Source reference: [`src/forms/ReadOnlyFormCollection.ts:172`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/ReadOnlyFormCollection.ts#L172).
 
 ### Parameters
 

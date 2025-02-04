@@ -2,10 +2,10 @@
 
 Gets the validation triggers that have been configured.
 
-Property type: [IReadOnlyObservableSet](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyObservableSet)\<[WellKnownValidationTrigger](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/WellKnownValidationTrigger) | [ValidationTrigger](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ValidationTrigger)\<[`unknown`](https://www.typescriptlang.org/docs/handbook/2/functions.html#unknown)\>\>.
+Property type: [IReadOnlyObservableSet](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IReadOnlyObservableSet)\<[WellKnownValidationTrigger](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/WellKnownValidationTrigger) | [ValidationTrigger](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ValidationTrigger)\>.
 
 ```ts
-readonly triggers: IReadOnlyObservableSet<WellKnownValidationTrigger | ValidationTrigger<unknown>>
+readonly triggers: IReadOnlyObservableSet<WellKnownValidationTrigger | ValidationTrigger>
 ```
 
-Source reference: [`src/validation/objectValidator/IReadOnlyObjectValidator.ts:25`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/IReadOnlyObjectValidator.ts#L25).
+Source reference: [`src/validation/objectValidator/IReadOnlyObjectValidator.ts:25`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/objectValidator/IReadOnlyObjectValidator.ts#L25).

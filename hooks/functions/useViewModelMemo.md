@@ -10,7 +10,7 @@ function useViewModelMemo<TViewModel extends undefined | null | INotifyPropertie
 ): TViewModel
 ```
 
-Source reference: [`src/hooks/UseViewModelMemo.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/hooks/UseViewModelMemo.ts#L21).
+Source reference: [`src/hooks/UseViewModelMemo.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/hooks/UseViewModelMemo.ts#L21).
 
 ### Generic Parameters
 

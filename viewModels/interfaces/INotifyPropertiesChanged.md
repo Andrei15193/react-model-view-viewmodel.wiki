@@ -6,7 +6,7 @@ A core interface for objects that notify subscribers when their properties have 
 interface INotifyPropertiesChanged
 ```
 
-Source reference: [`src/viewModels/INotifyPropertiesChanged.ts:6`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/viewModels/INotifyPropertiesChanged.ts#L6).
+Source reference: [`src/viewModels/INotifyPropertiesChanged.ts:6`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/viewModels/INotifyPropertiesChanged.ts#L6).
 
 ### Properties
 

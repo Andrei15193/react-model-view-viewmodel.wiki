@@ -8,4 +8,4 @@ Subscribes to set and item changes.
 protected subscribeToTarget(): void
 ```
 
-Source reference: [`src/validation/triggers/SetItemValidationTrigger.ts:86`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/triggers/SetItemValidationTrigger.ts#L86).
+Source reference: [`src/validation/triggers/SetItemValidationTrigger.ts:86`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/triggers/SetItemValidationTrigger.ts#L86).

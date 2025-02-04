@@ -9,7 +9,7 @@ interface IMapChangedEventHandler<TSubject, TKey, TItem>
     extends IEventHandler<TSubject, IMapChange<TKey, TItem>>
 ```
 
-Source reference: [`src/collections/observableMap/IMapChangedEventHandler.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableMap/IMapChangedEventHandler.ts#L10).
+Source reference: [`src/collections/observableMap/IMapChangedEventHandler.ts:10`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableMap/IMapChangedEventHandler.ts#L10).
 
 ### Generic Parameters
 

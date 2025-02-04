@@ -8,7 +8,7 @@ public constructor(
 )
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:20`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyContainer.ts#L20).
+Source reference: [`src/dependencies/DependencyContainer.ts:19`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/DependencyContainer.ts#L19).
 
 ### Parameters
 

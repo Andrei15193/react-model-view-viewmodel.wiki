@@ -8,7 +8,7 @@ protected add(
 ): this
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:260`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L260).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:262`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableSet/ReadOnlyObservableSet.ts#L262).
 
 ### Parameters
 

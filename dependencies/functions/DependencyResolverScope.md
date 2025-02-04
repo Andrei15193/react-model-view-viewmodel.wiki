@@ -5,16 +5,16 @@ Configures a dependency resolver scope in the context of child components.
 ```ts
 function DependencyResolverScope(
   __namedParameters: PropsWithChildren<IDependencyResolverScopeProps>
-): JSX.Element
+): ReactElement
 ```
 
-Source reference: [`src/dependencies/DependencyResolverContext.ts:77`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyResolverContext.ts#L77).
+Source reference: [`src/dependencies/DependencyResolverContext.ts:78`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/DependencyResolverContext.ts#L78).
 
 ### Parameters
 
 * **__namedParameters**: [PropsWithChildren](https://react.dev/learn/passing-props-to-a-component#passing-jsx-as-children)\<[IDependencyResolverScopeProps](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/IDependencyResolverScopeProps)\>
 
-### Returns: [JSX.Element](https://react.dev/learn/writing-markup-with-jsx)
+### Returns: [ReactElement](react.dev/reference/react/createElement)
 
 ### See also
 

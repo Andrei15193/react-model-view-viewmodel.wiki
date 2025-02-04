@@ -12,7 +12,7 @@ public registerScopedType<T>(
 ): DependencyContainer
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:104`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyContainer.ts#L104).
+Source reference: [`src/dependencies/DependencyContainer.ts:103`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/DependencyContainer.ts#L103).
 
 ### Generic Parameters
 
@@ -38,7 +38,7 @@ public registerScopedType<T>(
 ): DependencyContainer
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:112`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyContainer.ts#L112).
+Source reference: [`src/dependencies/DependencyContainer.ts:111`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/DependencyContainer.ts#L111).
 
 ### Generic Parameters
 

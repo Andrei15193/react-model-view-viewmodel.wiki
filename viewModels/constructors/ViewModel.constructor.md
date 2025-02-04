@@ -6,4 +6,4 @@ Initializes a new instance of the [`ViewModel`](https://github.com/Andrei15193/r
 public constructor()
 ```
 
-Source reference: [`src/viewModels/ViewModel.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/viewModels/ViewModel.ts#L14).
+Source reference: [`src/viewModels/ViewModel.ts:14`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/viewModels/ViewModel.ts#L14).

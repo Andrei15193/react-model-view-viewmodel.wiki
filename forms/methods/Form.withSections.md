@@ -11,7 +11,7 @@ protected withSections(
 ): FormCollection<Form<TValidationError>, TValidationError>
 ```
 
-Source reference: [`src/forms/Form.ts:759`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/forms/Form.ts#L759).
+Source reference: [`src/forms/Form.ts:756`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/forms/Form.ts#L756).
 
 ### Parameters
 

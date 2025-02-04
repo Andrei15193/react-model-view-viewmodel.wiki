@@ -9,7 +9,7 @@ public every<TContext = void>(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:289`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L289).
+Source reference: [`src/collections/observableCollections/ReadOnlyObservableCollection.ts:293`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ReadOnlyObservableCollection.ts#L293).
 
 ### Generic Parameters
 

@@ -6,7 +6,7 @@ Represents a read-only set-like object based on the [Set-like](https://developer
 interface ISetLike<TItem>
 ```
 
-Source reference: [`src/collections/observableSet/ISetLike.ts:5`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ISetLike.ts#L5).
+Source reference: [`src/collections/observableSet/ISetLike.ts:5`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableSet/ISetLike.ts#L5).
 
 ### Generic Parameters
 

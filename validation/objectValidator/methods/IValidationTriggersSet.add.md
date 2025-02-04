@@ -4,11 +4,11 @@ Ensures the given trigger is in the set.
 
 ```ts
 add<TKey = unknown, TItem = unknown>(
-  trigger: ValidationTrigger<unknown> | WellKnownValidationTrigger<TKey, TItem>
+  trigger: ValidationTrigger | WellKnownValidationTrigger<TKey, TItem>
 ): this
 ```
 
-Source reference: [`src/validation/objectValidator/IObjectValidator.ts:45`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/objectValidator/IObjectValidator.ts#L45).
+Source reference: [`src/validation/objectValidator/IObjectValidator.ts:45`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/objectValidator/IObjectValidator.ts#L45).
 
 ### Generic Parameters
 
@@ -22,7 +22,7 @@ Source reference: [`src/validation/objectValidator/IObjectValidator.ts:45`](http
 
 ### Parameters
 
-* **trigger**: [ValidationTrigger](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ValidationTrigger)\<[`unknown`](https://www.typescriptlang.org/docs/handbook/2/functions.html#unknown)\> | [WellKnownValidationTrigger](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/WellKnownValidationTrigger)\<_TKey_, _TItem_\>  
+* **trigger**: [ValidationTrigger](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/ValidationTrigger) | [WellKnownValidationTrigger](https://github.com/Andrei15193/react-model-view-viewmodel/wiki/WellKnownValidationTrigger)\<_TKey_, _TItem_\>  
 The validation trigger to add.
 
 ### Returns: [`this`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/this)

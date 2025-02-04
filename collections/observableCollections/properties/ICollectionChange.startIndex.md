@@ -8,4 +8,4 @@ Property type: [`number`](https://developer.mozilla.org/docs/Web/JavaScript/Refe
 readonly startIndex: number
 ```
 
-Source reference: [`src/collections/observableCollections/ICollectionChange.ts:7`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ICollectionChange.ts#L7).
+Source reference: [`src/collections/observableCollections/ICollectionChange.ts:7`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ICollectionChange.ts#L7).

@@ -11,7 +11,7 @@ type ComplexDependency<T, TAdditional extends readonly any[]> = {
 };
 ```
 
-Source reference: [`src/dependencies/IDependencyResolver.ts:112`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/IDependencyResolver.ts#L112).
+Source reference: [`src/dependencies/IDependencyResolver.ts:194`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/IDependencyResolver.ts#L194).
 
 ### Generic Parameters
 

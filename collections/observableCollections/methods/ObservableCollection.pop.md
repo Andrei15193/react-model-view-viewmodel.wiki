@@ -8,7 +8,7 @@ Removes the last element from the collection and returns it. If the collection i
 public pop(): undefined | TItem
 ```
 
-Source reference: [`src/collections/observableCollections/ObservableCollection.ts:49`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/ObservableCollection.ts#L49).
+Source reference: [`src/collections/observableCollections/ObservableCollection.ts:49`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/ObservableCollection.ts#L49).
 
 ### Returns: [`undefined`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/undefined) | _TItem_
 

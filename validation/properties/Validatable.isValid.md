@@ -8,4 +8,4 @@ Property type: [`boolean`](https://developer.mozilla.org/docs/Web/JavaScript/Ref
 public get isValid(): boolean
 ```
 
-Source reference: [`src/validation/Validatable.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/validation/Validatable.ts#L21).
+Source reference: [`src/validation/Validatable.ts:21`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/validation/Validatable.ts#L21).

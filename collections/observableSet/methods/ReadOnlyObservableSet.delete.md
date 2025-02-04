@@ -8,7 +8,7 @@ protected delete(
 ): boolean
 ```
 
-Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:283`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableSet/ReadOnlyObservableSet.ts#L283).
+Source reference: [`src/collections/observableSet/ReadOnlyObservableSet.ts:285`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableSet/ReadOnlyObservableSet.ts#L285).
 
 ### Parameters
 

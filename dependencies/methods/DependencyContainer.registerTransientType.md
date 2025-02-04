@@ -9,7 +9,7 @@ public registerTransientType<T>(
 ): DependencyContainer
 ```
 
-Source reference: [`src/dependencies/DependencyContainer.ts:153`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/dependencies/DependencyContainer.ts#L153).
+Source reference: [`src/dependencies/DependencyContainer.ts:152`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/dependencies/DependencyContainer.ts#L152).
 
 ### Generic Parameters
 

@@ -9,7 +9,7 @@ set(
 ): number
 ```
 
-Source reference: [`src/collections/observableCollections/IObservableCollection.ts:59`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.1/src/collections/observableCollections/IObservableCollection.ts#L59).
+Source reference: [`src/collections/observableCollections/IObservableCollection.ts:59`](https://github.com/Andrei15193/react-model-view-viewmodel/tree/3.0.2/src/collections/observableCollections/IObservableCollection.ts#L59).
 
 ### Parameters
 
